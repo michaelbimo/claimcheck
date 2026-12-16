@@ -1,5 +1,7 @@
 """Data parsing and normalization for ClaimCheck."""
 
+from __future__ import annotations
+
 import re
 from decimal import Decimal
 from datetime import datetime, date

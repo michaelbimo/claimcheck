@@ -159,10 +159,17 @@ Run everything from the repository root.
 python -m pytest
 python -m scripts.build_rulebook_index
 python -m scripts.generate_claims --split dev
-python -m scripts.run_configs --split dev
+
+# Role 2: fill the LLM cache (needs OPENAI_API_KEY), then replay without a key
+CLAIMCHECK_MODE=live python -m scripts.run_configs --split dev
+CLAIMCHECK_MODE=replay python -m scripts.run_configs --split dev
+
 python -m scripts.compute_metrics --split dev
 streamlit run app/streamlit_app.py
 ```
+
+Replay mode aborts on a cache miss. After a successful live run you should see
+non-empty `results/<split>/llm_calls.jsonl` and `retrieval.jsonl`.
 
 ## Team rules
 

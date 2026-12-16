@@ -1,7 +1,9 @@
+"""Deterministic business rules for insurance claim validation."""
+
+from __future__ import annotations
+
 from decimal import Decimal
 import re
-
-"""Deterministic business rules for insurance claim validation."""
 
 from claimcheck.schemas import (
     ExtractedClaim,

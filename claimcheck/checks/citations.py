@@ -1,5 +1,7 @@
 """Verify coverage citations against invoice lines and policy clauses."""
 
+from __future__ import annotations
+
 from claimcheck.schemas import CoverageJudgment, UNCLEAR
 from claimcheck.checks.quotes import verify_quote
 

@@ -12,13 +12,17 @@ import time
 from dataclasses import dataclass, field
 from typing import Any, Optional, Type, TypeVar
 
+from pathlib import Path
+
 from dotenv import load_dotenv
 from pydantic import BaseModel, ValidationError
 
 from claimcheck.llm.cache import LlmCache, make_cache_key
 from claimcheck.results_io import LlmCallRow
 
-load_dotenv()
+# Always load the repo-root .env (not whatever the process cwd happens to be).
+_REPO_ROOT = Path(__file__).resolve().parents[2]
+load_dotenv(_REPO_ROOT / ".env")
 
 T = TypeVar("T", bound=BaseModel)
 
@@ -71,6 +75,28 @@ def resolve_model(explicit: str | None = None) -> str:
     return (explicit or os.getenv("OPENAI_MODEL") or DEFAULT_MODEL).strip()
 
 
+def resolve_api_key() -> str:
+    """Return OPENAI_API_KEY from the environment / .env, or ''."""
+    return (os.getenv("OPENAI_API_KEY") or "").strip()
+
+
+def api_key_looks_invalid(key: str | None = None) -> str | None:
+    """Return a short reason if the key is missing or still a placeholder."""
+    key = (key if key is not None else resolve_api_key()).strip()
+    if not key:
+        return "OPENAI_API_KEY is empty"
+    upper = key.upper()
+    if "YOUR" in upper or "PASTE" in upper or key.endswith("_HERE"):
+        return (
+            "OPENAI_API_KEY looks like a placeholder (e.g. sk-YOUR_..._HERE). "
+            "Put your real key in the repo .env and unset any old shell export: "
+            "unset OPENAI_API_KEY"
+        )
+    if not key.startswith("sk-"):
+        return "OPENAI_API_KEY does not look like an OpenAI key (expected sk-...)"
+    return None
+
+
 class LlmClient:
     """Structured chat completions with cache + call logging."""
 
@@ -96,9 +122,11 @@ class LlmClient:
             return self._openai
         from openai import OpenAI
 
-        api_key = os.getenv("OPENAI_API_KEY")
-        if not api_key:
-            raise RuntimeError("OPENAI_API_KEY is required in live mode")
+        # Prefer the current env (after .env load). Do not reuse a stale key.
+        api_key = resolve_api_key()
+        bad = api_key_looks_invalid(api_key)
+        if bad:
+            raise RuntimeError(bad + f" (see {_REPO_ROOT / '.env'})")
         self._openai = OpenAI(api_key=api_key)
         return self._openai
 
@@ -184,6 +212,10 @@ class LlmClient:
                 f"cache miss in replay mode for claim_id={claim_id!r} "
                 f"stage={stage!r} schema={schema_name!r} (attempt {attempt})"
             )
+
+        bad = api_key_looks_invalid()
+        if bad:
+            raise RuntimeError(bad)
 
         client = self._get_openai()
         t0 = time.perf_counter()

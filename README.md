@@ -160,9 +160,13 @@ python -m pytest
 python -m scripts.build_rulebook_index
 python -m scripts.generate_claims --split dev
 
-# Role 2: fill the LLM cache (needs OPENAI_API_KEY), then replay without a key
-CLAIMCHECK_MODE=live python -m scripts.run_configs --split dev
-CLAIMCHECK_MODE=replay python -m scripts.run_configs --split dev
+# Role 2: put keys in .env (gitignored), then smoke one claim / full split
+# copy .env.example .env   # set OPENAI_API_KEY and CLAIMCHECK_MODE=live
+python -m scripts.run_one_claim --claim-id dev_0001
+python -m scripts.run_configs --split dev              # first 20 claims (default guard)
+python -m scripts.run_configs --split dev --limit 0    # full split
+# later, set CLAIMCHECK_MODE=replay in .env (no key needed if cache is warm)
+python -m scripts.run_configs --split dev
 
 python -m scripts.compute_metrics --split dev
 streamlit run app/streamlit_app.py
@@ -170,6 +174,7 @@ streamlit run app/streamlit_app.py
 
 Replay mode aborts on a cache miss. After a successful live run you should see
 non-empty `results/<split>/llm_calls.jsonl` and `retrieval.jsonl`.
+One-claim smoke output goes to `results/smoke/` by default.
 
 ## Team rules
 

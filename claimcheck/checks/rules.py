@@ -426,9 +426,8 @@ def check_limits(claim: ExtractedClaim) -> list[Finding]:
             limit = parse_limit(limit_text)
 
         if limit is None:
-            raise ValueError(
-                f"Cannot parse insurance limit: {limit_text}"
-            )
+            # Imperfect LLM extraction (e.g. bare "20") must not abort the run.
+            continue
 
         # Group usage by calendar year
         usage_by_year = {}

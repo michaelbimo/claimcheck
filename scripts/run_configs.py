@@ -1,6 +1,10 @@
 """Run each evaluation config and write results/<split>/*.jsonl.
 
     python -m scripts.run_configs --split dev
+    python -m scripts.run_configs --split dev --limit 0   # all claims
+
+By default only the first 20 claims run (API-cost guard). Pass --limit 0
+for the full split.
 
 Writes the files listed in docs/pipeline_output_files.md:
   baseline.jsonl, full_rulebook.jsonl, rag.jsonl, rag_top2.jsonl,
@@ -20,6 +24,11 @@ from __future__ import annotations
 
 import argparse
 from pathlib import Path
+
+from dotenv import load_dotenv
+
+# override=True so a stale shell OPENAI_API_KEY does not beat the repo .env
+load_dotenv(Path(__file__).resolve().parents[1] / ".env", override=True)
 
 from claimcheck.io import list_claims
 from claimcheck.llm.client import LlmClient, ReplayCacheMiss, claimcheck_mode
@@ -41,9 +50,15 @@ from claimcheck.results_io import (
 from claimcheck.schemas import Config
 
 PIPELINE_CONFIGS = (Config.RAG, Config.RAG_TOP2, Config.FULL_RULEBOOK)
+DEFAULT_RUN_GUARD = 20  # first N claims; 0 = no guard (full split)
 
 
-def run_split(split: str, *, results_root: str | Path = "results") -> Path:
+def run_split(
+    split: str,
+    *,
+    results_root: str | Path = "results",
+    limit: int = DEFAULT_RUN_GUARD,
+) -> Path:
     claims_dir = Path("data/claims") / split
     if not claims_dir.is_dir():
         raise SystemExit(f"missing claims split: {claims_dir}")
@@ -55,7 +70,13 @@ def run_split(split: str, *, results_root: str | Path = "results") -> Path:
     if not claims:
         raise SystemExit(f"no claims found under {claims_dir}")
 
-    print(f"Running {len(claims)} {split} claims (mode={mode}, model={client.model})")
+    total = len(claims)
+    if limit > 0:
+        claims = claims[:limit]
+    print(
+        f"Running {len(claims)} of {total} {split} claims "
+        f"(limit={limit if limit > 0 else 'none'}, mode={mode}, model={client.model})"
+    )
 
     extractions = []
     retrieval_rows: list[dict] = []
@@ -156,8 +177,19 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--split", choices=["dev", "test"], required=True)
     parser.add_argument("--results-root", default="results")
+    parser.add_argument(
+        "--limit",
+        type=int,
+        default=DEFAULT_RUN_GUARD,
+        help=(
+            f"Max claims to run (default: {DEFAULT_RUN_GUARD}). "
+            "Pass 0 for the full split."
+        ),
+    )
     args = parser.parse_args()
-    run_split(args.split, results_root=args.results_root)
+    if args.limit < 0:
+        raise SystemExit("--limit must be >= 0")
+    run_split(args.split, results_root=args.results_root, limit=args.limit)
 
 
 if __name__ == "__main__":

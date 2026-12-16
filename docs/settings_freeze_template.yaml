@@ -1,0 +1,47 @@
+# Copy to docs/settings_freeze.yaml and complete jointly with Role 2.
+# Do not mark approved until every field is resolved and all approvers sign off.
+experiment:
+  name: ClaimCheck frozen comparison
+  split: test
+  expected_claim_count: 80
+  repository_commit: ""
+  frozen_at_utc: ""
+models:
+  provider: ""
+  extraction_model: ""
+  judge_model: ""
+  baseline_model: ""
+  model_version_or_snapshot: ""
+generation:
+  temperature: null
+  top_p: null
+  max_output_tokens: null
+  retry_count: null
+prompts:
+  extraction_prompt_sha256: ""
+  baseline_prompt_sha256: ""
+  judge_prompt_sha256: ""
+retrieval:
+  embedding_model: ""
+  embedding_model_version: ""
+  vector_index_commit_or_hash: ""
+  retrieval_pool_size: 5
+  rag_judge_context_size: 5
+  rag_top2_judge_context_size: 2
+runtime:
+  python_version: ""
+  dependency_lock_hash: ""
+  cache_mode: ""
+  cache_database_hash: ""
+  deterministic_seed: 5250
+  concurrency: null
+  timeout_seconds: null
+  failure_policy: "NEEDS_REVIEW after configured retry limit"
+approvals:
+  role_1_data_owner: ""
+  role_2_pipeline_owner: ""
+  role_3_checks_owner: ""
+  role_4_integration_owner: ""
+  instructor_or_team_approval: ""
+# Change to true only after settings are frozen, recorded, and approved.
+test_evaluation_approved: false

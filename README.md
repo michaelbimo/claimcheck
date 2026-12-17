@@ -9,6 +9,11 @@ the claim to a human reviewer. It never approves or denies a claim. Its only
 labels are `NEEDS_REVIEW` and `NO_ISSUES_DETECTED`, and the second does not
 mean the claim is cleared.
 
+> Status: Core claim-review pipeline implemented and operational.
+> The four evaluation configurations (baseline, full_rulebook, rag,
+> rag_top2) are integrated. Development evaluation on 40 claims
+> is complete.
+
 ## How it works
 
 1. **Extraction (LLM).** Fields go into a Pydantic schema, each with a quote

@@ -9,9 +9,6 @@ the claim to a human reviewer. It never approves or denies a claim. Its only
 labels are `NEEDS_REVIEW` and `NO_ISSUES_DETECTED`, and the second does not
 mean the claim is cleared.
 
-> Status: work in progress. The repository skeleton is in place; most modules
-> are still stubs.
-
 ## How it works
 
 1. **Extraction (LLM).** Fields go into a Pydantic schema, each with a quote
@@ -136,7 +133,7 @@ tests/              pytest
 | 1. Data and evaluation | 01 Build the claim data, 02 Measure the results | Sara Haghani |
 | 2. LLM pipeline | 03 Build the LLM stages, 04 Add the other setups | to agree at kickoff |
 | 3. Rules and checks | 05 Rules and checks, 06 Attack and audit | to agree at kickoff |
-| 4. App and delivery | 07 Run and integrate, 08 App and video | to agree at kickoff |
+| 4. App and delivery | 07 Run and integrate, 08 App and video | Michael Wicaksono |
 
 ## Setup
 

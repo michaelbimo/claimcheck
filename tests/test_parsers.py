@@ -131,6 +131,11 @@ def test_session_limit():
     ) == 20
 
 
+def test_session_limit_bare_count():
+    assert parse_session_limit("20") == 20
+    assert parse_session_limit("20 sessions") == 20
+
+
 def test_session_limit_unlimited():
     assert parse_session_limit("no annual limit") is None
 

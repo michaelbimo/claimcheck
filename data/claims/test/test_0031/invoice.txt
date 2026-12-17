@@ -1,0 +1,16 @@
+GREENFIELD FAMILY PRACTICE
+Itemized Statement
+
+Invoice number: GFP-2026-7029
+Patient: Lucas Nguyen
+Date of birth: 12/02/1979
+
+Line  Date        Service                                        Amount
+1     2026-08-03  Physiotherapy: guided recovery exercises       $130.00
+2     2026-08-04  Hinged knee brace                              $175.00
+3     2026-08-09  Physiotherapy session, therapeutic exercise    $135.00
+4     2026-08-14  Prescription: ibuprofen 600 mg, 30 tablets     $25.00
+
+Total charges: $465.00
+Paid by patient: $465.00
+Balance due: $0.00

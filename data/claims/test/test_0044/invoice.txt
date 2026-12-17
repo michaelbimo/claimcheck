@@ -1,0 +1,17 @@
+HILLCREST CARE CLINIC
+Itemized Statement
+
+Invoice number: HCC-2026-6042
+Patient: Omar Larsen
+Date of birth: 07/11/2004
+
+Line  Date        Service                                        Amount
+1     2026-01-12  Pharyngeal swab, bacterial growth test         $45.00
+2     2026-01-16  Rigid ankle brace                              $225.00
+3     2026-01-19  Office visit: assessment, sore right knee      $185.00
+4     2026-01-20  Physiotherapy: guided recovery exercises       $100.00
+5     2026-01-21  CT scan of chest, without contrast             $465.00
+
+Total charges: $1020.00
+Paid by patient: $1020.00
+Balance due: $0.00

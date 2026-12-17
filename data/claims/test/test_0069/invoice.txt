@@ -1,0 +1,15 @@
+GREENFIELD FAMILY PRACTICE
+Itemized Statement
+
+Invoice number: GFP-2026-9218
+Patient: Aisha Bennett
+Date of birth: 06/11/1996
+
+Line  Date        Service                                        Amount
+1     2026-07-09  Crutches rental, 6 weeks                       70.00 USD
+2     2026-07-10  Office visit for an aching lower back          200.00 USD
+3     2026-07-14  Ibuprofen 600 mg, 30 tablets, on prescription  25.00 USD
+
+Total charges: 295.00 USD
+Paid by patient: 295.00 USD
+Balance due: 0.00 USD

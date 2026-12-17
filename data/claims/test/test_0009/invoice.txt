@@ -1,0 +1,18 @@
+BAYVIEW MEDICAL ASSOCIATES
+Itemized Statement
+
+Invoice number: BMA-2026-2741
+Patient: Laura Ivanova
+Date of birth: 12/17/1988
+
+Line  Date        Service                                        Amount
+1     2026-08-08  Crutches on hire, 6 weeks                      $75.00
+2     2026-08-11  Office visit, recheck                          $130.00
+3     2026-08-13  Brace fitting and adjustment                   $50.00
+4     2026-08-15  Pool physiotherapy, physician-prescribed       $95.00
+5     2026-08-18  Ankle brace with stiff side stays              $260.00
+6     2026-08-19  Office visit: assessment, sore right knee      $155.00
+
+Total charges: $765.00
+Paid by patient: $765.00
+Balance due: $0.00

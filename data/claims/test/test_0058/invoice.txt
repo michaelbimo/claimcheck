@@ -1,0 +1,17 @@
+HILLCREST CARE CLINIC
+Itemized Statement
+
+Invoice number: HCC-2026-3670
+Patient: Grace Reyes
+Date of birth: 07/05/1956
+
+Line  Date        Service                                        Amount
+1     04 Jul 2026 Video call with doctor, recheck                $100.00
+2     08 Jul 2026 Extended office visit, 45 minutes              $250.00
+3     15 Jul 2026 Physiotherapy session, electrotherapy          $130.00
+4     16 Jul 2026 Office visit, recheck                          $100.00
+5     19 Jul 2026 Prescription: ibuprofen 600 mg, 30 tablets     $10.00
+
+Total charges: $590.00
+Paid by patient: $590.00
+Balance due: $0.00

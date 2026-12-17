@@ -9,6 +9,7 @@ from __future__ import annotations
 import hashlib
 import json
 import sqlite3
+import threading
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Any, Optional
@@ -47,36 +48,39 @@ def make_cache_key(
 
 
 class LlmCache:
-    """Persistent SQLite cache for structured LLM responses."""
+    """Persistent SQLite cache for structured LLM responses (thread-safe)."""
 
     def __init__(self, path: str | Path | None = None) -> None:
         self.path = Path(path) if path else DEFAULT_CACHE_PATH
         self.path.parent.mkdir(parents=True, exist_ok=True)
-        self._conn = sqlite3.connect(str(self.path))
+        self._lock = threading.Lock()
+        self._conn = sqlite3.connect(str(self.path), check_same_thread=False)
         self._conn.row_factory = sqlite3.Row
         self._init_db()
 
     def _init_db(self) -> None:
-        self._conn.execute(
-            """
-            CREATE TABLE IF NOT EXISTS llm_cache (
-                cache_key TEXT PRIMARY KEY,
-                model TEXT NOT NULL,
-                response_json TEXT NOT NULL,
-                input_tokens INTEGER NOT NULL,
-                output_tokens INTEGER NOT NULL,
-                latency_s REAL NOT NULL
+        with self._lock:
+            self._conn.execute(
+                """
+                CREATE TABLE IF NOT EXISTS llm_cache (
+                    cache_key TEXT PRIMARY KEY,
+                    model TEXT NOT NULL,
+                    response_json TEXT NOT NULL,
+                    input_tokens INTEGER NOT NULL,
+                    output_tokens INTEGER NOT NULL,
+                    latency_s REAL NOT NULL
+                )
+                """
             )
-            """
-        )
-        self._conn.commit()
+            self._conn.commit()
 
     def get(self, cache_key: str) -> Optional[CacheEntry]:
-        row = self._conn.execute(
-            "SELECT model, response_json, input_tokens, output_tokens, latency_s "
-            "FROM llm_cache WHERE cache_key = ?",
-            (cache_key,),
-        ).fetchone()
+        with self._lock:
+            row = self._conn.execute(
+                "SELECT model, response_json, input_tokens, output_tokens, latency_s "
+                "FROM llm_cache WHERE cache_key = ?",
+                (cache_key,),
+            ).fetchone()
         if row is None:
             return None
         return CacheEntry(
@@ -97,21 +101,23 @@ class LlmCache:
         output_tokens: int,
         latency_s: float,
     ) -> None:
-        self._conn.execute(
-            """
-            INSERT INTO llm_cache
-                (cache_key, model, response_json, input_tokens, output_tokens, latency_s)
-            VALUES (?, ?, ?, ?, ?, ?)
-            ON CONFLICT(cache_key) DO UPDATE SET
-                model=excluded.model,
-                response_json=excluded.response_json,
-                input_tokens=excluded.input_tokens,
-                output_tokens=excluded.output_tokens,
-                latency_s=excluded.latency_s
-            """,
-            (cache_key, model, response_json, input_tokens, output_tokens, latency_s),
-        )
-        self._conn.commit()
+        with self._lock:
+            self._conn.execute(
+                """
+                INSERT INTO llm_cache
+                    (cache_key, model, response_json, input_tokens, output_tokens, latency_s)
+                VALUES (?, ?, ?, ?, ?, ?)
+                ON CONFLICT(cache_key) DO UPDATE SET
+                    model=excluded.model,
+                    response_json=excluded.response_json,
+                    input_tokens=excluded.input_tokens,
+                    output_tokens=excluded.output_tokens,
+                    latency_s=excluded.latency_s
+                """,
+                (cache_key, model, response_json, input_tokens, output_tokens, latency_s),
+            )
+            self._conn.commit()
 
     def close(self) -> None:
-        self._conn.close()
+        with self._lock:
+            self._conn.close()

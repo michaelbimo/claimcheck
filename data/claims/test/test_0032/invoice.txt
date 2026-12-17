@@ -1,0 +1,18 @@
+LAKESIDE CLINIC
+Itemized Statement
+
+Invoice number: LC-2026-3052
+Patient: Maria Murphy
+Date of birth: 01/20/1958
+
+Line  Date        Service                                        Amount
+1     2026-04-08  Whole-body MRI, health screening package       $735.00
+2     2026-04-10  MRI of lumbar spine, without contrast          $1015.00
+3     2026-04-11  Rigid ankle brace                              $245.00
+4     2026-04-18  Elbow crutches, two                            $100.00
+5     2026-04-18  Physiotherapy at the home, housebound patient  $180.00
+6     2026-04-21  Gauze pads, sterile, 10 pack                   $30.00
+
+Total charges: $2305.00
+Paid by patient: $2305.00
+Balance due: $0.00

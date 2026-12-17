@@ -1,0 +1,16 @@
+MEMBER REIMBURSEMENT CLAIM FORM
+
+Plan ID: HP-BRONZE-2026
+Member ID: M-598242
+Member name: James Reyes
+Date of birth: 1975-03-24
+Patient relationship to member: Self
+Address: 231 Oak Avenue, Providence, RI 02903
+
+Provider name: Lakeside Clinic
+Dates of service: 2025-12-24 to 2026-01-17
+Total amount claimed: $555.00
+Itemized bill attached: Yes
+
+Member signature: James Reyes
+Date signed: 2026-01-21

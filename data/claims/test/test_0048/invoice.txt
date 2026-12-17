@@ -1,0 +1,18 @@
+GREENFIELD FAMILY PRACTICE
+Itemized Statement
+
+Invoice number: GFP-2026-6236
+Patient: Michael Walker
+Date of birth: 05/02/1966
+
+Line  Date        Service                                        Amount
+1     2026-09-17  Blood test, complete blood count               $25.00
+2     2026-09-18  CT of the thorax, without contrast             $440.00
+3     2026-09-22  CT scan of chest, without contrast             $470.00
+4     2026-09-24  Physiotherapy home visit, housebound patient   $160.00
+5     2026-10-04  Urine dipstick analysis                        $40.00
+6     2026-10-08  MRI of right knee, without contrast            $725.00
+
+Total charges: $1,860.00
+Paid by patient: $1,860.00
+Balance due: $0.00

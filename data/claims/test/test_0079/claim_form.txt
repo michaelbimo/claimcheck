@@ -1,0 +1,16 @@
+MEMBER REIMBURSEMENT CLAIM FORM
+
+Plan ID: HP-GOLD-2026
+Member ID: M-890233
+Member name: Omar Moreau
+Date of birth: November 6, 1984
+Patient relationship to member: Self
+Address: 161 Oak Avenue, Portland, ME 04101
+
+Provider name: Lakeside Clinic
+Dates of service: July 6, 2026 to July 12, 2026
+Total amount claimed: $865.00
+Itemized bill attached: Yes
+
+Member signature: Omar Moreau
+Date signed: July 17, 2026

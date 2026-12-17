@@ -1,0 +1,16 @@
+MEMBER REIMBURSEMENT CLAIM FORM
+
+Plan ID: HP-BRONZE-2026
+Member ID: M-517580
+Member name: Brian Costa
+Date of birth: 1966-11-01
+Patient relationship to member: Self
+Address: 38 Lake Drive, Portland, ME 04101
+
+Provider name: Greenfield Family Practice
+Dates of service: 2025-12-28 to 2026-01-09
+Total amount claimed: 425.00 USD
+Itemized bill attached: Yes
+
+Member signature: Brian Costa
+Date signed: 2026-01-14

@@ -1,0 +1,17 @@
+NORTHGATE HEALTH CENTER
+Itemized Statement
+
+Invoice number: NHC-2026-7536
+Patient: Elena Chen
+Date of birth: 03/14/1979
+
+Line  Date        Service                                        Amount
+1     2026-10-15  Physiotherapy initial assessment               $155.00
+2     2026-10-19  Crutches rental, 6 weeks                       $55.00
+3     2026-10-19  MRI of lumbar spine, without contrast          $960.00
+4     2026-10-21  Physiotherapy: first examination and plan      $125.00
+5     2026-10-31  Crutches rental                                $40.00
+
+Total charges: $1,335.00
+Paid by patient: $1,335.00
+Balance due: $0.00

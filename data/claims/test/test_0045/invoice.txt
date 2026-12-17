@@ -1,0 +1,16 @@
+LAKESIDE CLINIC
+Itemized Statement
+
+Invoice number: LC-2026-1174
+Patient: James Reyes
+Date of birth: 03/26/1975
+
+Line  Date        Service                                        Amount
+1     24 Dec 2025 Physiotherapy initial assessment               $125.00
+2     04 Jan 2026 Rigid ankle brace                              $205.00
+3     14 Jan 2026 Hinged knee brace                              $160.00
+4     17 Jan 2026 Brace sizing and adjustment by supplier        $50.00
+
+Total charges: $540.00
+Paid by patient: $540.00
+Balance due: $0.00

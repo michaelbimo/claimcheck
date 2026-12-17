@@ -1,0 +1,16 @@
+MEMBER REIMBURSEMENT CLAIM FORM
+
+Plan ID: HP-BRONZE-2026
+Member ID: M-215128
+Member name: Grace Novak
+Date of birth: 1968-01-22
+Patient relationship to member: Self
+Address: 2 Cedar Lane, Portland, ME 04101
+
+Provider name: Northgate Health Center
+Dates of service: 2026-01-26 to 2026-02-13
+Total amount claimed: 1,670.00 USD
+Itemized bill attached: Yes
+
+Member signature: Grace Novak
+Date signed: 2026-02-23

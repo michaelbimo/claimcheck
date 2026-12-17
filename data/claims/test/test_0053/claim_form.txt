@@ -1,0 +1,16 @@
+MEMBER REIMBURSEMENT CLAIM FORM
+
+Plan ID: HP-GOLD-2026
+Member ID: M-648225
+Member name: Robert Foster
+Date of birth: 2002-04-04
+Patient relationship to member: Self
+Address: 212 Lake Drive, Worcester, MA 01608
+
+Provider name: Bayview Medical Associates
+Dates of service: 2026-04-15 to 2026-05-01
+Total amount claimed: 1,015.00 USD
+Itemized bill attached: Yes
+
+Member signature: Robert Foster
+Date signed: 2026-05-06

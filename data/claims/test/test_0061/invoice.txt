@@ -1,0 +1,16 @@
+LAKESIDE CLINIC
+Itemized Statement
+
+Invoice number: LC-2026-2415
+Patient: Daniel Nguyen
+Date of birth: 10/09/1994
+
+Line  Date        Service                                        Amount
+1     2026-04-22  Office visit for an aching lower back          $210.00
+2     2026-04-22  Blood test, complete blood count               $25.00
+3     2026-04-24  MRI of left shoulder                           $725.00
+4     2026-05-06  Brace sizing and adjustment by supplier        $40.00
+
+Total charges: $1,000.00
+Paid by patient: $1,000.00
+Balance due: $0.00

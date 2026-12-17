@@ -1,0 +1,15 @@
+BAYVIEW MEDICAL ASSOCIATES
+Itemized Statement
+
+Invoice number: BMA-2026-6181
+Patient: Sofia Nguyen
+Date of birth: 10/12/1954
+
+Line  Date        Service                                        Amount
+1     2026-07-24  Office visit, review of test results           $90.00
+2     2026-07-30  Telehealth visit by video, follow-up           $120.00
+3     2026-08-06  Throat swab culture                            $55.00
+
+Total charges: $265.00
+Paid by patient: $265.00
+Balance due: $0.00

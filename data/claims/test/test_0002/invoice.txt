@@ -1,0 +1,15 @@
+HILLCREST CARE CLINIC
+Itemized Statement
+
+Invoice number: HCC-2026-9838
+Patient: Laura Silva
+Date of birth: 02/12/1964
+
+Line  Date        Service                                        Amount
+1     2026-05-01  Office visit to go over laboratory findings    $125.00
+2     2026-05-02  Office visit, recheck                          $110.00
+3     2026-05-12  Office visit for an aching lower back          $205.00
+
+Total charges: $440.00
+Paid by patient: $440.00
+Balance due: $0.00

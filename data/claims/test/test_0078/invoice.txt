@@ -1,0 +1,16 @@
+LAKESIDE CLINIC
+Itemized Statement
+
+Invoice number: LC-2026-7830
+Patient: Kevin Walker
+Date of birth: 09/11/1999
+
+Line  Date        Service                                        Amount
+1     2026-11-27  Physiotherapy session, therapeutic exercise    $140.00
+2     2026-12-03  Hinged knee brace to prevent football injury   $125.00
+3     2026-12-03  Physiotherapy session, therapeutic exercise    $140.00
+4     2026-12-04  Physiotherapy: hands-on joint mobilisation     $135.00
+
+Total charges: $540.00
+Paid by patient: $540.00
+Balance due: $0.00

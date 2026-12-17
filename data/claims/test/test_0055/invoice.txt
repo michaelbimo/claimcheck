@@ -1,0 +1,15 @@
+HILLCREST CARE CLINIC
+Itemized Statement
+
+Invoice number: HCC-2026-5360
+Patient: Elena Costa
+Date of birth: 09/09/1964
+
+Line  Date        Service                                        Amount
+1     2026-07-19  Prescription: ibuprofen 600 mg, 30 tablets     $35.00
+2     2026-07-19  Pharyngeal swab, bacterial growth test         $40.00
+3     2026-07-21  Office visit, evaluation of lower back pain    $155.00
+
+Total charges: $245.00
+Paid by patient: $245.00
+Balance due: $0.00

@@ -1,0 +1,16 @@
+MEMBER REIMBURSEMENT CLAIM FORM
+
+Member name: Laura Ivanova
+Member ID: M-277285
+Plan ID: HP-GOLD-2026
+Date of birth: 1988-12-17
+Patient relationship to member: Self
+Address: 158 Pine Street, Springfield, MA 01103
+
+Provider name: Bayview Medical Associates
+Total amount claimed: $765.00
+Dates of service: 2026-08-08 to 2026-08-19
+Itemized bill attached: Yes
+
+Member signature: Laura Ivanova
+Date signed: 2026-08-23

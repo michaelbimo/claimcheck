@@ -1,0 +1,18 @@
+GREENFIELD FAMILY PRACTICE
+Itemized Statement
+
+Invoice number: GFP-2026-2271
+Patient: Sofia Patel
+Date of birth: 08/03/1999
+
+Line  Date        Service                                        Amount
+1     2026-04-10  Ankle brace with stiff side stays              $270.00
+2     2026-04-16  Rigid ankle brace                              $235.00
+3     2026-04-20  CT scan of chest, without contrast             $490.00
+4     2026-04-21  MRI scan, right knee joint, without contrast   $595.00
+5     2026-04-22  Pharyngeal swab, bacterial growth test         $55.00
+6     2026-04-28  Office visit to go over laboratory findings    $150.00
+
+Total charges: $1,795.00
+Paid by patient: $1,795.00
+Balance due: $0.00

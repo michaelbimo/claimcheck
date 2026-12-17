@@ -1,0 +1,15 @@
+SUMMIT ORTHOPEDICS
+Itemized Statement
+
+Invoice number: SO-2026-6639
+Patient: Michael Reyes
+Date of birth: 02/28/1966
+
+Line  Date        Service                                        Amount
+1     2026-04-23  Physiotherapy: guided recovery exercises       $120.00
+2     2026-04-29  Physiotherapy session, manual therapy          $110.00
+3     2026-05-05  Pharyngeal swab, bacterial growth test         $45.00
+
+Total charges: $275.00
+Paid by patient: $275.00
+Balance due: $0.00

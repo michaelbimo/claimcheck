@@ -1,0 +1,16 @@
+MEMBER REIMBURSEMENT CLAIM FORM
+
+Plan ID:                         HP-SILVER-2026
+Member ID:
+Member name:                     Omar Foster
+Date of birth:                   1971-04-17
+Patient relationship to member:  Self
+Address:                         203 Elm Street, Hartford, CT 06103
+
+Provider name:                   Harbor View Physicians
+Dates of service:                2026-03-26 to 2026-03-31
+Total amount claimed:            $545.00
+Itemized bill attached:          Yes
+
+Member signature:                Omar Foster
+Date signed:                     2026-04-06

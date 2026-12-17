@@ -1,0 +1,16 @@
+BAYVIEW MEDICAL ASSOCIATES
+Itemized Statement
+
+Invoice number: BMA-2026-4580
+Patient: Elena Bennett
+Date of birth: 08/17/2004
+
+Line  Date        Service                                        Amount
+1     2026-05-28  Physiotherapy at the home, housebound patient  $135.00
+2     2026-06-02  Office visit, follow-up                        $140.00
+3     2026-06-14  Telehealth visit by video, follow-up           $85.00
+4     2026-06-15  Branded prescription, no generic available     $70.00
+
+Total charges: $430.00
+Paid by patient: $430.00
+Balance due: $0.00

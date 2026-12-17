@@ -1,0 +1,17 @@
+NORTHGATE HEALTH CENTER
+Itemized Statement
+
+Invoice number: NHC-2026-4101
+Patient: Maria Grant
+Date of birth: 08/09/1973
+
+Line  Date        Service                                        Amount
+1     2026-12-13  Brace fitting and adjustment                   $55.00
+2     2026-12-19  Brace sizing and adjustment by supplier        $40.00
+3     2026-12-23  CT scan of chest, without contrast             $475.00
+4     2026-12-25  Blood sample analysis, full cell count         $40.00
+5     2027-01-07  Open-scanner MRI, shoulder, without contrast   $865.00
+
+Total charges: $1,475.00
+Paid by patient: $1,475.00
+Balance due: $0.00

@@ -1,0 +1,92 @@
+{
+  "split": "test",
+  "rulebook_ready": true,
+  "generated": {
+    "claims": 80,
+    "claims_per_category": {
+      "clean": 16,
+      "format_variation": 12,
+      "single_fault": 32,
+      "multi_fault": 10,
+      "ambiguous": 10
+    },
+    "claims_per_fault_type": {
+      "missing_field": 7,
+      "identity_mismatch": 7,
+      "line_total_error": 7,
+      "invoice_form_mismatch": 7,
+      "date_outside_coverage": 7,
+      "limit_exceeded": 7,
+      "excluded_service": 7,
+      "unmet_condition": 6
+    },
+    "fault_instances": 55
+  },
+  "planned": {
+    "claims": 80,
+    "claims_per_category": {
+      "clean": 16,
+      "format_variation": 12,
+      "single_fault": 32,
+      "multi_fault": 10,
+      "ambiguous": 10
+    },
+    "claims_per_fault_type": {
+      "missing_field": 7,
+      "identity_mismatch": 7,
+      "line_total_error": 7,
+      "invoice_form_mismatch": 7,
+      "date_outside_coverage": 7,
+      "limit_exceeded": 7,
+      "excluded_service": 7,
+      "unmet_condition": 6
+    },
+    "fault_instances": 55
+  },
+  "claims_per_variation": {
+    "date_long": 7,
+    "date_short": 7,
+    "amount_no_comma": 4,
+    "amount_usd": 7,
+    "extra_spaces": 7,
+    "field_order": 7
+  },
+  "faulty_claims": {
+    "with_variation": 21,
+    "without_variation": 21
+  },
+  "service_rows": {
+    "covered_plain": {
+      "lines": 297,
+      "reworded_lines": 136,
+      "distinct_rows": 44,
+      "test_only_rows": 0
+    },
+    "covered_look_alike": {
+      "lines": 46,
+      "reworded_lines": 22,
+      "distinct_rows": 22,
+      "test_only_rows": 10
+    },
+    "excluded": {
+      "lines": 7,
+      "reworded_lines": 1,
+      "distinct_rows": 7,
+      "test_only_rows": 2
+    },
+    "unmet_condition": {
+      "lines": 6,
+      "reworded_lines": 2,
+      "distinct_rows": 6,
+      "test_only_rows": 2
+    },
+    "ambiguous": {
+      "lines": 10,
+      "reworded_lines": 0,
+      "distinct_rows": 5,
+      "test_only_rows": 1
+    },
+    "claims_with_a_look_alike": 40
+  },
+  "skipped_claims": []
+}

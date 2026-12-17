@@ -1,0 +1,16 @@
+GREENFIELD FAMILY PRACTICE
+Itemized Statement
+
+Invoice number: GFP-2026-6140
+Patient: Brian Kim
+Date of birth: 06/03/2000
+
+Line  Date        Service                                        Amount
+1     2026-11-11  Urine dipstick analysis                        25.00 USD
+2     2026-11-14  MRI of right knee, without contrast            730.00 USD
+3     2026-11-14  Office visit for an aching lower back          175.00 USD
+4     2026-11-14  Elbow crutches, two                            105.00 USD
+
+Total charges: 1,035.00 USD
+Paid by patient: 1,035.00 USD
+Balance due: 0.00 USD

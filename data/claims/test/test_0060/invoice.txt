@@ -1,0 +1,15 @@
+GREENFIELD FAMILY PRACTICE
+Itemized Statement
+
+Invoice number: GFP-2026-4631
+Patient: Mei Silva
+Date of birth: 08/13/1957
+
+Line  Date        Service                                        Amount
+1     2026-02-27  Physiotherapy session, therapeutic exercise    $125.00
+2     2026-03-05  Office visit, follow-up                        $125.00
+3     2026-03-16  Gauze pads, sterile, 10 pack                   $25.00
+
+Total charges: $275.00
+Paid by patient: $275.00
+Balance due: $0.00

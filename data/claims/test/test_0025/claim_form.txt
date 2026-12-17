@@ -1,0 +1,16 @@
+MEMBER REIMBURSEMENT CLAIM FORM
+
+Member name: Lucas Moreau
+Member ID: M-180285
+Plan ID: HP-SILVER-2026
+Date of birth: 2005-12-04
+Patient relationship to member: Self
+Address: 127 Lake Drive, Worcester, MA 01608
+
+Provider name: Riverside Medical Group
+Total amount claimed: 725.00 USD
+Dates of service: 2026-09-29 to 2026-10-17
+Itemized bill attached: Yes
+
+Member signature: Lucas Moreau
+Date signed: 2026-10-26

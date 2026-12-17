@@ -1,0 +1,16 @@
+MEMBER REIMBURSEMENT CLAIM FORM
+
+Plan ID: HP-BRONZE-2026
+Member ID: M-839022
+Member name: David Ahmed
+Date of birth: 1984-04-10
+Patient relationship to member: Self
+Address: 170 Cedar Lane, Providence, RI 02903
+
+Provider name: Riverside Medical Group
+Dates of service: 2026-04-20 to 2026-05-04
+Total amount claimed: $960.00
+Itemized bill attached: Yes
+
+Member signature: David Ahmed
+Date signed: 2026-05-14

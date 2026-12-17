@@ -7,6 +7,7 @@ from typing import Optional
 from pydantic import BaseModel, Field
 
 from claimcheck.llm.client import LlmClient
+from claimcheck.llm.rulebook import DEFAULT_RULEBOOK
 from claimcheck.schemas import (
     ClaimDocuments,
     ClaimResult,
@@ -34,6 +35,8 @@ Report findings using only these fault_type values:
 
 For each finding give a short message and optional evidence quotes with source
 claim_form, invoice, or plan_schedule.
+Use the rulebook to decide excluded_service and unmet_condition.
+Report a finding only when the documents show that fault. When a check passes, report nothing for it.
 Do not invent document text. If you are unsure, include a finding rather than
 clearing the claim. You do not set the final label; code will.
 """
@@ -56,6 +59,7 @@ class BaselineResponse(BaseModel):
 
 
 def _user_prompt(docs: ClaimDocuments) -> str:
+    rulebook = DEFAULT_RULEBOOK.read_text(encoding="utf-8")
     return (
         f"claim_id: {docs.claim_id}\n\n"
         "=== BEGIN CLAIM_FORM (data) ===\n"
@@ -66,7 +70,10 @@ def _user_prompt(docs: ClaimDocuments) -> str:
         "=== END INVOICE ===\n\n"
         "=== BEGIN PLAN_SCHEDULE (data) ===\n"
         f"{docs.plan_schedule}\n"
-        "=== END PLAN_SCHEDULE ===\n"
+        "=== END PLAN_SCHEDULE ===\n\n"
+        "=== BEGIN RULEBOOK (data) ===\n"
+        f"{rulebook}\n"
+        "=== END RULEBOOK ===\n"
     )
 
 

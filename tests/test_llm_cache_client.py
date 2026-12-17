@@ -134,3 +134,15 @@ def test_live_writes_cache_and_replay_hits(tmp_path):
     assert replay.call_log.rows[0]["cached"] is True
     # Replay preserves recorded latency
     assert replay.call_log.rows[0]["latency_s"] == live.call_log.rows[0]["latency_s"]
+
+
+def test_cache_key_depends_on_temperature():
+    same = dict(
+        model="m",
+        messages=[{"role": "user", "content": "hi"}],
+        schema_name="Tiny",
+        schema_json="{}",
+    )
+    assert make_cache_key(**same, temperature=0.0) != make_cache_key(**same, temperature=1.0)
+    assert make_cache_key(**same, temperature=0.0) != make_cache_key(**same)
+    assert make_cache_key(**same, temperature=0.0) == make_cache_key(**same, temperature=0.0)

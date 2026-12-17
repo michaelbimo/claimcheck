@@ -19,6 +19,17 @@ Normalize when clear:
 - dates as YYYY-MM-DD when possible
 - money amounts as plain numbers with two decimals when possible (e.g. 1215.00)
 
+Copy exactly, never normalize:
+- plan limits: value is the full text after the colon, word for word
+  (e.g. "up to $1,500 per calendar year" or "no annual limit"), never only a number
+
+Quotes of invoice line items:
+- copy each quote from that line's own row only, never from the column headings or another row
+
+Blank fields:
+- if a label is printed with nothing after it, value is null (not the word "null")
+  and quote is the printed label; never fill it from another document
+
 Include every invoice line_item with its printed line_no.
 Include every plan limit row you can find (category + limit text).
 Do not invent values that are not in the documents.

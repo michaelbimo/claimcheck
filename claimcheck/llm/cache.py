@@ -31,6 +31,7 @@ def make_cache_key(
     messages: list[dict[str, Any]],
     schema_name: str,
     schema_json: str,
+    temperature: float | None = None,
 ) -> str:
     payload = {
         "model": model,
@@ -38,6 +39,9 @@ def make_cache_key(
         "schema_name": schema_name,
         "schema_json": schema_json,
     }
+    # Part of the key, so answers made at another temperature are not reused.
+    if temperature is not None:
+        payload["temperature"] = temperature
     blob = json.dumps(payload, sort_keys=True, ensure_ascii=False, default=str)
     return hashlib.sha256(blob.encode("utf-8")).hexdigest()
 

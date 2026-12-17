@@ -27,6 +27,7 @@ load_dotenv(_REPO_ROOT / ".env")
 T = TypeVar("T", bound=BaseModel)
 
 DEFAULT_MODEL = "gpt-4o-mini"
+TEMPERATURE = 0.0  # fixed, so a run varies as little as possible
 
 
 class ReplayCacheMiss(RuntimeError):
@@ -191,6 +192,7 @@ class LlmClient:
             messages=messages,
             schema_name=schema_name,
             schema_json=schema_json,
+            temperature=TEMPERATURE,
         )
         cached = self.cache.get(key)
         if cached is not None:
@@ -224,6 +226,7 @@ class LlmClient:
             model=self.model,
             messages=messages,
             response_format=response_model,
+            temperature=TEMPERATURE,
         )
         latency_s = time.perf_counter() - t0
         usage = getattr(completion, "usage", None)

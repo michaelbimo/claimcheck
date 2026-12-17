@@ -280,3 +280,49 @@ def test_run_pipeline_config_writes_compatible_shapes(tmp_path):
     write_llm_calls(client.call_log.rows, split="dev", root=tmp_path)
     assert (tmp_path / "dev" / "retrieval.jsonl").exists()
     assert (tmp_path / "dev" / "llm_calls.jsonl").exists()
+
+
+def test_baseline_ignores_pipeline_checks(tmp_path):
+    from claimcheck.schemas import FaultType, Finding
+
+    docs = load_claim(SAMPLE)
+    fake = FakeOpenAI({"BaselineResponse": BaselineResponse(findings=[])})
+    client = LlmClient(
+        mode="live",
+        cache=LlmCache(tmp_path / "c.sqlite"),
+        call_log=CallLog(),
+        openai_client=fake,
+    )
+    result, pools = run_pipeline_config(
+        docs,
+        Config.BASELINE,
+        client,
+        extracted=_sample_extracted(),
+        unverified_fields=["plan.limits.0.limit"],
+        check_findings=[
+            Finding(fault_type=FaultType.MISSING_FIELD, message="from the checks", evidence=[])
+        ],
+        extraction_errors=["extraction failed: boom"],
+    )
+    assert pools is None
+    assert result.config == Config.BASELINE
+    assert result.findings == []
+    assert result.unverified_fields == []
+    assert result.errors == []
+    assert result.label == Label.NO_ISSUES_DETECTED
+
+
+def test_baseline_prompt_holds_the_rulebook(tmp_path):
+    docs = load_claim(SAMPLE)
+    fake = FakeOpenAI({"BaselineResponse": BaselineResponse(findings=[])})
+    client = LlmClient(
+        mode="live",
+        cache=LlmCache(tmp_path / "c.sqlite"),
+        call_log=CallLog(),
+        openai_client=fake,
+    )
+    run_baseline(docs, client)
+    user = fake._completions.calls[0]["messages"][1]["content"]
+    rulebook = RULEBOOK.read_text(encoding="utf-8")
+    assert "=== BEGIN RULEBOOK (data) ===\n" + rulebook + "\n=== END RULEBOOK ===" in user
+    assert user.index("=== END PLAN_SCHEDULE ===") < user.index("=== BEGIN RULEBOOK (data) ===")

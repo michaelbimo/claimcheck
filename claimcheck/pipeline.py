@@ -117,14 +117,10 @@ def run_pipeline_config(
     from claimcheck.llm.client import ReplayCacheMiss
 
     if config == Config.BASELINE:
+        # The baseline gets the documents only: no pipeline checks,
+        # no unverified fields and no extraction errors.
         try:
-            result = run_baseline(
-                docs,
-                client,
-                unverified_fields=unverified_fields,
-                extra_findings=check_findings,
-                errors=errors,
-            )
+            result = run_baseline(docs, client)
         except ReplayCacheMiss:
             raise
         except Exception as exc:  # noqa: BLE001
@@ -132,10 +128,10 @@ def run_pipeline_config(
                 claim_id=docs.claim_id,
                 config=Config.BASELINE,
                 label=Label.NEEDS_REVIEW,
-                findings=check_findings,
+                findings=[],
                 judgments=[],
-                unverified_fields=unverified_fields,
-                errors=errors + [f"baseline failed: {exc}"],
+                unverified_fields=[],
+                errors=[f"baseline failed: {exc}"],
             )
         return result, None
 

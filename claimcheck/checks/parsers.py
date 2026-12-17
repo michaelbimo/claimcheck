@@ -1,5 +1,7 @@
 """Data parsing and normalization for ClaimCheck."""
 
+from __future__ import annotations
+
 import re
 from decimal import Decimal
 from datetime import datetime, date
@@ -20,6 +22,7 @@ def parse_amount(value: str | None) -> Decimal | None:
         return None
 
     return Decimal(text.replace("$", "").replace(",", ""))
+
 
 def parse_date(value: str | None) -> date | None:
     """Convert different date formats into a standard date."""
@@ -45,6 +48,7 @@ def parse_date(value: str | None) -> date | None:
 
     return None
 
+
 def normalize_text(value: str | None) -> str | None:
     """Standardize text for consistent comparisons."""
 
@@ -54,6 +58,7 @@ def normalize_text(value: str | None) -> str | None:
     text = " ".join(value.lower().split())
 
     return text or None
+
 
 def parse_limit(value: str | None) -> Decimal | None:
     """Extract a monetary limit from an annual plan limit."""
@@ -75,19 +80,27 @@ def parse_limit(value: str | None) -> Decimal | None:
 
     return None
 
+
 def parse_session_limit(value: str | None) -> int | None:
-    """Extract the annual session limit from a plan."""
+    """Extract the annual session limit from a plan.
+
+    Accepts the schedule phrasing and a bare count from extraction, e.g. \"20\".
+    """
 
     text = normalize_text(value)
 
     if not text:
         return None
 
-    pattern = r"up to (\d+) sessions? per calendar year"
+    patterns = (
+        r"up to (\d+) sessions? per calendar year",
+        r"(\d+) sessions?(?: per calendar year)?",
+        r"^(\d+)$",
+    )
 
-    match = re.fullmatch(pattern, text)
-
-    if match:
-        return int(match.group(1))
+    for pattern in patterns:
+        match = re.fullmatch(pattern, text)
+        if match:
+            return int(match.group(1))
 
     return None

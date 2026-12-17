@@ -1,3 +1,7 @@
+"""Verify extracted quotations against original documents."""
+
+from __future__ import annotations
+
 import re
 
 from claimcheck.schemas import (
@@ -11,7 +15,6 @@ from claimcheck.checks.parsers import (
     parse_date,
     normalize_text
 )
-"""Verify extracted quotations against original documents."""
 
 
 def verify_quote(quote: str | None, source_text: str | None) -> bool:

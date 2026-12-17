@@ -85,7 +85,7 @@ def metric_card(label: str, value: Any, help_text: str | None = None) -> None:
 
 st.set_page_config(page_title="ClaimCheck | App & Delivery", page_icon="🧾", layout="wide")
 st.title("ClaimCheck")
-st.caption("Evidence-grounded insurance claim review · Role 4 demo · Read-only results viewer")
+st.caption("Evidence-grounded insurance claim review · Read-only results viewer")
 
 with st.sidebar:
     st.header("Experiment")

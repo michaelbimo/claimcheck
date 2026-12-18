@@ -1,0 +1,17 @@
+LAKESIDE CLINIC
+Itemized Statement
+
+Invoice number: LC-2026-6449
+Patient: Elena Moreau
+Date of birth: 05/09/1989
+
+Line  Date        Service                                        Amount
+1     2026-03-03  MRI of lumbar spine, without contrast          $845.00
+2     2026-03-05  Ankle brace with stiff side stays              $250.00
+3     2026-03-06  Prescription: ibuprofen 600 mg, 30 tablets     $10.00
+4     2026-03-15  Brand-name prescription, no generic available  $120.00
+5     2026-03-16  Elbow crutches, two                            $70.00
+
+Total charges: $1,295.00
+Paid by patient: $1,295.00
+Balance due: $0.00

@@ -1,0 +1,18 @@
+BAYVIEW MEDICAL ASSOCIATES
+Itemized Statement
+
+Invoice number: BMA-2026-6925
+Patient: Robert Foster
+Date of birth: 04/04/2002
+
+Line  Date        Service                                        Amount
+1     2026-04-15  Cardiology office visit, physician referral    195.00 USD
+2     2026-04-15  Blood test, complete blood count               50.00 USD
+3     2026-04-17  Ankle brace with stiff side stays              265.00 USD
+4     2026-04-20  Rigid ankle brace                              275.00 USD
+5     2026-04-26  Physiotherapy: guided recovery exercises       125.00 USD
+6     2026-05-01  Physiotherapy session, therapeutic exercise    105.00 USD
+
+Total charges: 1,015.00 USD
+Paid by patient: 1,015.00 USD
+Balance due: 0.00 USD

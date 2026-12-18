@@ -1,0 +1,17 @@
+LAKESIDE CLINIC
+Itemized Statement
+
+Invoice number: LC-2026-3475
+Patient: James Nguyen
+Date of birth: 02/15/1974
+
+Line  Date        Service                                        Amount
+1     2026-07-01  Office visit to go over laboratory findings    $130.00
+2     2026-07-01  Prescription: ibuprofen 600 mg, 30 tablets     $35.00
+3     2026-07-11  Prescription: ibuprofen 600 mg, 30 tablets     $25.00
+4     2026-07-12  Throat swab culture                            $50.00
+5     2026-07-16  Brand-name prescription, generic available     $75.00
+
+Total charges: $315.00
+Paid by patient: $315.00
+Balance due: $0.00

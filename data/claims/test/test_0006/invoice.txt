@@ -1,0 +1,15 @@
+BAYVIEW MEDICAL ASSOCIATES
+Itemized Statement
+
+Invoice number: BMA-2026-7843
+Patient: Lucas Bennett
+Date of birth: 11/12/1994
+
+Line  Date        Service                                        Amount
+1     2026-08-27  CT of abdomen, with contrast, authorized       $645.00
+2     2026-08-31  MRI of lumbar spine, without contrast          $740.00
+3     2026-09-05  Brace fitting and adjustment                   $60.00
+
+Total charges: $1,445.00
+Paid by patient: $1,445.00
+Balance due: $0.00

@@ -1,0 +1,17 @@
+GREENFIELD FAMILY PRACTICE
+Itemized Statement
+
+Invoice number: GFP-2026-8218
+Patient: Kevin Novak
+Date of birth: 08/14/1963
+
+Line  Date        Service                                        Amount
+1     2026-05-27  Office visit, evaluation of lower back pain    $195.00
+2     2026-05-31  Pharyngeal swab, bacterial growth test         $50.00
+3     2026-06-04  Physiotherapy: guided recovery exercises       $120.00
+4     2026-06-07  Office visit, follow-up                        $120.00
+5     2026-06-15  DNA analysis of BRCA genes, physician-ordered  $400.00
+
+Total charges: $885.00
+Paid by patient: $885.00
+Balance due: $0.00

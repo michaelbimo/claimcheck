@@ -1,0 +1,17 @@
+GREENFIELD FAMILY PRACTICE
+Itemized Statement
+
+Invoice number: GFP-2026-9719
+Patient: Michael Hughes
+Date of birth: 07/03/1990
+
+Line  Date        Service                                        Amount
+1     2026-04-01  Knee brace with side hinges                    $115.00
+2     2026-04-05  Physiotherapy with electrical stimulation      $100.00
+3     2026-04-06  Office visit, evaluation of right knee pain    $220.00
+4     2026-04-15  Physiotherapy with electrical stimulation      $135.00
+5     2026-04-16  CT scan of chest, without contrast             $615.00
+
+Total charges: $1115.00
+Paid by patient: $1115.00
+Balance due: $0.00

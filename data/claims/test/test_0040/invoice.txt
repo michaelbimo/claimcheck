@@ -1,0 +1,15 @@
+LAKESIDE CLINIC
+Itemized Statement
+
+Invoice number: LC-2026-8833
+Patient: Laura Okafor
+Date of birth: 08/13/1982
+
+Line  Date        Service                                        Amount
+1     2026-03-20  Office visit for an aching lower back          $205.00
+2     2026-03-21  Low-dose CT lung screening, age 62             $270.00
+3     2026-03-22  Open-scanner MRI, shoulder, without contrast   $910.00
+
+Total charges: $1,290.00
+Paid by patient: $1,290.00
+Balance due: $0.00

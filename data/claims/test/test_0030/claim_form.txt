@@ -1,0 +1,16 @@
+MEMBER REIMBURSEMENT CLAIM FORM
+
+Plan ID: HP-BRONZE-2026
+Member ID: M-451149
+Member name: Laura Reyes
+Date of birth: 1955-02-18
+Patient relationship to member: Self
+Address: 66 Maple Road, Springfield, MA 01103
+
+Provider name: Summit Orthopedics
+Dates of service: 2026-10-21 to 2026-11-01
+Total amount claimed: $1,765.00
+Itemized bill attached: Yes
+
+Member signature: Laura Reyes
+Date signed: 2026-11-06

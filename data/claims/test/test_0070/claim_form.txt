@@ -1,0 +1,16 @@
+MEMBER REIMBURSEMENT CLAIM FORM
+
+Plan ID: HP-BRONZE-2026
+Member ID: M-272075
+Member name: Brian Rossi
+Date of birth: 1969-02-08
+Patient relationship to member: Self
+Address: 72 Maple Road, Hartford, CT 06103
+
+Provider name: Riverside Medical Group
+Dates of service: 2026-07-12 to 2026-07-20
+Total amount claimed: $670.00
+Itemized bill attached: Yes
+
+Member signature: Brian Rossi
+Date signed: 2026-07-22

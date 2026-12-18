@@ -1,0 +1,17 @@
+LAKESIDE CLINIC
+Itemized Statement
+
+Invoice number: LC-2026-1978
+Patient: Brian Walker
+Date of birth: 04/14/1976
+
+Line  Date        Service                                        Amount
+1     2026-04-29  Open-scanner MRI, shoulder, without contrast   $940.00
+2     2026-04-29  Prescription: ibuprofen 600 mg, 30 tablets     $15.00
+3     2026-04-30  Blood test, complete blood count               $25.00
+4     2026-05-14  Physiotherapy: guided recovery exercises       $135.00
+5     2026-05-16  Physiotherapy initial assessment               $130.00
+
+Total charges: $1,245.00
+Paid by patient: $1,245.00
+Balance due: $0.00

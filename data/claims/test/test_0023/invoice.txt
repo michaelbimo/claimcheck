@@ -1,0 +1,16 @@
+HILLCREST CARE CLINIC
+Itemized Statement
+
+Invoice number: HCC-2026-2077
+Patient: Kevin Nguyen
+Date of birth: 02/08/1969
+
+Line  Date        Service                                        Amount
+1     2026-01-15  Physiotherapy session, manual therapy          $135.00
+2     2026-01-28  Crutches rental                                $80.00
+3     2026-01-29  CT scan of chest, without contrast             $485.00
+4     2026-01-29  Throat swab culture                            $60.00
+
+Total charges: $760.00
+Paid by patient: $760.00
+Balance due: $0.00

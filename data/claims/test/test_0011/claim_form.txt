@@ -1,0 +1,16 @@
+MEMBER REIMBURSEMENT CLAIM FORM
+
+Plan ID: HP-SILVER-2026
+Member ID: M-381528
+Member name: Michael Okafor
+Date of birth: 1966-05-22
+Patient relationship to member: Self
+Address: 200 Oak Avenue, Worcester, MA 01608
+
+Provider name: Lakeside Clinic
+Dates of service: 2026-01-31 to 2026-02-07
+Total amount claimed: $715.00
+Itemized bill attached: Yes
+
+Member signature: Michael Okafor
+Date signed: 2026-02-09

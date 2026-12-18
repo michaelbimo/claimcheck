@@ -1,0 +1,16 @@
+MEMBER REIMBURSEMENT CLAIM FORM
+
+Plan ID: HP-SILVER-2026
+Member ID: M-913119
+Member name: Thomas Reyes
+Date of birth: 1995-09-28
+Patient relationship to member: Self
+Address: 105 Elm Street, Portland, ME 04101
+
+Provider name: Hillcrest Care Clinic
+Dates of service: 2026-01-14 to 2026-01-31
+Total amount claimed: $930.00
+Itemized bill attached: Yes
+
+Member signature: Thomas Reyes
+Date signed: 2026-02-07

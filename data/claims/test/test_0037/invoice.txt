@@ -1,0 +1,17 @@
+NORTHGATE HEALTH CENTER
+Itemized Statement
+
+Invoice number: NHC-2026-5187
+Patient: Grace Novak
+Date of birth: 01/22/1968
+
+Line  Date        Service                                        Amount
+1     26 Jan 2026 CT scan of chest, without contrast             700.00 USD
+2     28 Jan 2026 Prescription: ibuprofen 600 mg, 30 tablets     25.00 USD
+3     03 Feb 2026 CT scan of chest, without contrast             405.00 USD
+4     07 Feb 2026 Rigid ankle brace                              195.00 USD
+5     13 Feb 2026 Genetic test, BRCA, physician-ordered          345.00 USD
+
+Total charges: 1,670.00 USD
+Paid by patient: 1,670.00 USD
+Balance due: 0.00 USD

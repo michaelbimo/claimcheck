@@ -1,0 +1,16 @@
+MEMBER REIMBURSEMENT CLAIM FORM
+
+Plan ID: HP-GOLD-2026
+Member ID: M-861874
+Member name: Elena Walker
+Date of birth: October 10, 1983
+Patient relationship to member: Self
+Address: 222 Pine Street, Providence, RI 02903
+
+Provider name: Greenfield Family Practice
+Dates of service: December 30, 2025 to January 21, 2026
+Total amount claimed: $930.00
+Itemized bill attached: Yes
+
+Member signature: Elena Walker
+Date signed: January 25, 2026

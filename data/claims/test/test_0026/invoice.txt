@@ -1,0 +1,16 @@
+LAKESIDE CLINIC
+Itemized Statement
+
+Invoice number: LC-2026-3142
+Patient: Elena Ahmed
+Date of birth: 06/04/1995
+
+Line  Date        Service                                        Amount
+1     2026-05-12  Brace fitting and adjustment                   $35.00
+2     2026-05-22  Gauze pads, sterile, 10 pack                   $25.00
+3     2026-05-25  Hinged knee brace                              $145.00
+4     2026-05-25  Office visit, follow-up                        $140.00
+
+Total charges: $345.00
+Paid by patient: $345.00
+Balance due: $0.00

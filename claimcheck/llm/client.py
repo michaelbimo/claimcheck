@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import json
 import os
+import threading
 import time
 from dataclasses import dataclass, field
 from typing import Any, Optional, Type, TypeVar
@@ -28,6 +29,8 @@ T = TypeVar("T", bound=BaseModel)
 
 DEFAULT_MODEL = "gpt-4o-mini"
 TEMPERATURE = 0.0  # fixed, so a run varies as little as possible
+DEFAULT_TIMEOUT_S = 90.0
+DEFAULT_MAX_RETRIES = 4
 
 
 class ReplayCacheMiss(RuntimeError):
@@ -36,9 +39,12 @@ class ReplayCacheMiss(RuntimeError):
 
 @dataclass
 class CallLog:
-    """In-memory llm_calls.jsonl rows for one pipeline run."""
+    """Thread-safe in-memory llm_calls.jsonl rows for one pipeline run."""
 
     rows: list[dict] = field(default_factory=list)
+    _lock: threading.Lock = field(
+        default_factory=threading.Lock, init=False, repr=False, compare=False
+    )
 
     def add(
         self,
@@ -62,10 +68,13 @@ class CallLog:
             model=model,
             cached=cached,
         )
-        self.rows.append(row.model_dump(mode="json", exclude_none=True))
+        dumped = row.model_dump(mode="json", exclude_none=True)
+        with self._lock:
+            self.rows.append(dumped)
 
     def clear(self) -> None:
-        self.rows.clear()
+        with self._lock:
+            self.rows.clear()
 
 
 def claimcheck_mode() -> str:
@@ -117,19 +126,27 @@ class LlmClient:
         self.cache = cache if cache is not None else LlmCache()
         self.call_log = call_log if call_log is not None else CallLog()
         self._openai = openai_client  # lazy or injected for tests
+        self._openai_lock = threading.Lock()
 
     def _get_openai(self) -> Any:
         if self._openai is not None:
             return self._openai
-        from openai import OpenAI
+        with self._openai_lock:
+            if self._openai is not None:
+                return self._openai
+            from openai import OpenAI
 
-        # Prefer the current env (after .env load). Do not reuse a stale key.
-        api_key = resolve_api_key()
-        bad = api_key_looks_invalid(api_key)
-        if bad:
-            raise RuntimeError(bad + f" (see {_REPO_ROOT / '.env'})")
-        self._openai = OpenAI(api_key=api_key)
-        return self._openai
+            # Prefer the current env (after .env load). Do not reuse a stale key.
+            api_key = resolve_api_key()
+            bad = api_key_looks_invalid(api_key)
+            if bad:
+                raise RuntimeError(bad + f" (see {_REPO_ROOT / '.env'})")
+            self._openai = OpenAI(
+                api_key=api_key,
+                timeout=DEFAULT_TIMEOUT_S,
+                max_retries=DEFAULT_MAX_RETRIES,
+            )
+            return self._openai
 
     def complete_structured(
         self,

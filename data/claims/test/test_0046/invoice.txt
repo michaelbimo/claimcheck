@@ -1,0 +1,17 @@
+BAYVIEW MEDICAL ASSOCIATES
+Itemized Statement
+
+Invoice number: BMA-2026-7039
+Patient: Lucas Moreau
+Date of birth: 10/07/1982
+
+Line  Date        Service                                        Amount
+1     2026-10-05  Gauze pads, sterile, 10 pack                   $40.00
+2     2026-10-09  Open MRI of shoulder, without contrast         $890.00
+3     2026-10-11  Extended office visit, 45 minutes              $220.00
+4     2026-10-14  Crutches rental                                $60.00
+5     2026-10-15  Hinged knee brace                              $115.00
+
+Total charges: $1,325.00
+Paid by patient: $1,325.00
+Balance due: $0.00

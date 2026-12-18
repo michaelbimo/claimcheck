@@ -1,0 +1,18 @@
+RIVERSIDE MEDICAL GROUP
+Itemized Statement
+
+Invoice number: RMG-2026-9905
+Patient: Mei Foster
+Date of birth: 10/21/1971
+
+Line  Date        Service                                        Amount
+1     2026-09-27  Office visit to go over laboratory findings    $130.00
+2     2026-09-29  Brand-name prescription, no generic available  $105.00
+3     2026-10-01  CT scan of chest, without contrast             $455.00
+4     2026-10-03  Open MRI of shoulder, without contrast         $845.00
+5     2026-10-13  Gauze pads, sterile, 10 pack                   $40.00
+6     2026-10-14  Office visit, evaluation of lower back pain    $170.00
+
+Total charges: $1,745.00
+Paid by patient: $1,745.00
+Balance due: $0.00

@@ -116,3 +116,70 @@ def test_run_split_writes_all_output_files(tmp_path, monkeypatch):
     assert any(c.get("config") == "pipeline" for c in calls)
     assert any(c.get("stage") == "baseline" for c in calls)
     assert any(c.get("stage") == "judge" for c in calls)
+
+
+def test_run_split_workers_keep_claim_order(tmp_path, monkeypatch):
+    claims_root = tmp_path / "data" / "claims" / "dev"
+    claims_root.mkdir(parents=True)
+    first = load_claim(SAMPLE, claim_id="dev_0001")
+    second = first.model_copy(update={"claim_id": "dev_0002"})
+    save_claim(first, claims_root)
+    save_claim(second, claims_root)
+
+    extracted = _sample_extracted().model_copy(update={"claim_id": "dev_0001"})
+    rag = RulebookRAG.from_rulebook(RULEBOOK, in_memory=True)
+    from claimcheck.llm.judge import retrieve_for_claim
+
+    pools = retrieve_for_claim(extracted, rag)
+
+    def judge_resp(kwargs):
+        content = kwargs["messages"][1]["content"]
+        line_no = 2 if "line_no: 2" in content else 1
+        if line_no not in pools:
+            line_no = sorted(pools)[0]
+        clause = pools[line_no][0]
+        item = next(i for i in extracted.invoice.line_items if i.line_no == line_no)
+        return JudgeResponse(
+            judgments=[
+                JudgeLineResult(
+                    line_no=line_no,
+                    category="COVERED",
+                    clause_id=clause,
+                    line_quote=item.description.quote,
+                    clause_quote=rag.by_id[clause].text[:50],
+                )
+            ]
+        )
+
+    client = LlmClient(
+        mode="live",
+        cache=LlmCache(tmp_path / "cache.sqlite"),
+        call_log=CallLog(),
+        openai_client=FakeOpenAI(
+            {
+                "ExtractedClaim": extracted,
+                "JudgeResponse": judge_resp,
+                "BaselineResponse": BaselineResponse(findings=[]),
+            }
+        ),
+    )
+    monkeypatch.chdir(tmp_path)
+    rb = tmp_path / "data" / "rulebook"
+    rb.mkdir(parents=True)
+    shutil.copy(RULEBOOK, rb / "gold_2026.txt")
+    monkeypatch.setattr(run_configs_mod, "LlmClient", lambda: client)
+    monkeypatch.setattr(
+        run_configs_mod,
+        "RulebookRAG",
+        type("R", (), {"from_rulebook": staticmethod(lambda **kw: rag)}),
+    )
+
+    out = run_configs_mod.run_split(
+        "dev", results_root=tmp_path / "results", workers=4
+    )
+    ids = [
+        json.loads(line)["claim_id"]
+        for line in (out / "baseline.jsonl").read_text(encoding="utf-8").splitlines()
+        if line.strip()
+    ]
+    assert ids == ["dev_0001", "dev_0002"]

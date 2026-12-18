@@ -1,0 +1,15 @@
+SUMMIT ORTHOPEDICS
+Itemized Statement
+
+Invoice number: SO-2026-6696
+Patient: Elena Moreau
+Date of birth: 12/04/2003
+
+Line  Date        Service                                        Amount
+1     22 Sep 2026 Branded prescription, no generic available     $60.00
+2     24 Sep 2026 Pharyngeal swab, bacterial growth test         $60.00
+3     10 Oct 2026 MRI scan of the lower back, without contrast   $770.00
+
+Total charges: $845.00
+Paid by patient: $845.00
+Balance due: $0.00

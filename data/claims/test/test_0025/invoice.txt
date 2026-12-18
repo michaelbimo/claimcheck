@@ -1,0 +1,18 @@
+RIVERSIDE MEDICAL GROUP
+Itemized Statement
+
+Invoice number: RMG-2026-8776
+Patient: Lucas Moreau
+Date of birth: 12/04/2005
+
+Line  Date        Service                                        Amount
+1     2026-09-29  Physiotherapy: guided recovery exercises       130.00 USD
+2     2026-10-07  Knee brace with side hinges                    150.00 USD
+3     2026-10-07  Physiotherapy: first examination and plan      120.00 USD
+4     2026-10-10  Office visit, evaluation of right knee pain    170.00 USD
+5     2026-10-12  Gauze pads, sterile, 10 pack                   15.00 USD
+6     2026-10-17  Office visit, review of test results           140.00 USD
+
+Total charges: 725.00 USD
+Paid by patient: 725.00 USD
+Balance due: 0.00 USD

@@ -1,0 +1,16 @@
+MEMBER REIMBURSEMENT CLAIM FORM
+
+Plan ID: HP-SILVER-2026
+Member ID: M-835405
+Member name: Maria Murphy
+Date of birth: 1958-01-20
+Patient relationship to member: Self
+Address: 32 Pine Street, Worcester, MA 01608
+
+Provider name: Lakeside Clinic
+Dates of service: 2026-04-08 to 2026-04-21
+Total amount claimed: $2305.00
+Itemized bill attached: Yes
+
+Member signature: Maria Murphy
+Date signed: 2026-04-28

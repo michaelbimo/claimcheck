@@ -1,0 +1,16 @@
+MEMBER REIMBURSEMENT CLAIM FORM
+
+Plan ID: HP-BRONZE-2026
+Member ID: M-129795
+Member name: Sofia Chen
+Date of birth: June 21, 1979
+Patient relationship to member: Self
+Address: 36 Maple Road, Hartford, CT 06103
+
+Provider name: Summit Orthopedics
+Dates of service: May 16, 2026 to May 28, 2026
+Total amount claimed: $400.00
+Itemized bill attached: Yes
+
+Member signature: Sofia Chen
+Date signed: June 4, 2026

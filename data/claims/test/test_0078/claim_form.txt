@@ -1,0 +1,16 @@
+MEMBER REIMBURSEMENT CLAIM FORM
+
+Member name: Kevin Walker
+Member ID: M-274119
+Plan ID: HP-SILVER-2026
+Date of birth: 1999-09-11
+Patient relationship to member: Self
+Address: 9 Oak Avenue, Hartford, CT 06103
+
+Provider name: Lakeside Clinic
+Total amount claimed: $540.00
+Dates of service: 2026-11-27 to 2026-12-04
+Itemized bill attached: Yes
+
+Member signature: Kevin Walker
+Date signed: 2026-12-14

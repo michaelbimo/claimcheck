@@ -1,0 +1,16 @@
+NORTHGATE HEALTH CENTER
+Itemized Statement
+
+Invoice number: NHC-2026-7268
+Patient: Hannah Costa
+Date of birth: 05/02/1963
+
+Line  Date        Service                                        Amount
+1     12 Jan 2026 Physiotherapy initial assessment               $160.00
+2     12 Jan 2026 Sedation for MRI, ordered by physician         $140.00
+3     14 Jan 2026 Crutches rental, 6 weeks                       $65.00
+4     21 Jan 2026 Telehealth visit by video, follow-up           $100.00
+
+Total charges: $465.00
+Paid by patient: $465.00
+Balance due: $0.00

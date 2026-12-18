@@ -1,0 +1,16 @@
+MEMBER REIMBURSEMENT CLAIM FORM
+
+Member name: Sofia Moreau
+Member ID: M-374062
+Plan ID: HP-SILVER-2026
+Date of birth: 2001-08-26
+Patient relationship to member: Self
+Address: 13 Lake Drive, Providence, RI 02903
+
+Provider name: Summit Orthopedics
+Total amount claimed: $435.00
+Dates of service: 2025-12-27 to 2026-01-14
+Itemized bill attached: Yes
+
+Member signature: Sofia Moreau
+Date signed: 2026-01-24

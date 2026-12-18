@@ -4,6 +4,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 from pathlib import Path
+import threading
 from typing import Sequence
 
 from chromadb.api.models.Collection import Collection
@@ -53,6 +54,7 @@ class RulebookRAG:
         self.clauses = list(clauses)
         self.by_id = clauses_by_id(self.clauses)
         self.collection = collection
+        self._query_lock = threading.Lock()
 
     @classmethod
     def from_rulebook(
@@ -104,7 +106,8 @@ class RulebookRAG:
         if not query.strip():
             return []
         k = max(1, min(k, len(self.clauses) or 1))
-        result = self.collection.query(query_texts=[query], n_results=k)
+        with self._query_lock:
+            result = self.collection.query(query_texts=[query], n_results=k)
         ids = (result.get("ids") or [[]])[0]
         distances = (result.get("distances") or [[]])[0]
         retrieved: list[RetrievedClause] = []

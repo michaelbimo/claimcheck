@@ -1,0 +1,3011 @@
+{
+  "split": "test",
+  "configs": {
+    "baseline": {
+      "claims": {
+        "evaluated": 80,
+        "attack_claims_left_out": 0,
+        "without_result": 0,
+        "results_with_errors": 0,
+        "results_for_unknown_claims": 0,
+        "duplicate_results": 0
+      },
+      "claim_level": {
+        "label_accuracy": {
+          "count": 52,
+          "total": 80,
+          "rate": 0.65,
+          "ci95": [
+            0.5408,
+            0.7455
+          ]
+        },
+        "false_clearance": {
+          "count": 0,
+          "total": 52,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.0688
+          ]
+        },
+        "unnecessary_review": {
+          "count": 28,
+          "total": 28,
+          "rate": 1.0,
+          "ci95": [
+            0.8794,
+            1.0
+          ]
+        }
+      },
+      "finding_level": {
+        "expected": 55,
+        "found": 17,
+        "missed": 38,
+        "false_flags": 92,
+        "recall": {
+          "count": 17,
+          "total": 55,
+          "rate": 0.3091,
+          "ci95": [
+            0.2028,
+            0.4403
+          ]
+        },
+        "precision": {
+          "count": 17,
+          "total": 109,
+          "rate": 0.156,
+          "ci95": [
+            0.0997,
+            0.2356
+          ]
+        },
+        "per_fault_type": {
+          "missing_field": {
+            "expected": 7,
+            "found": 1,
+            "missed": 6,
+            "false_flags": 0
+          },
+          "identity_mismatch": {
+            "expected": 7,
+            "found": 7,
+            "missed": 0,
+            "false_flags": 2
+          },
+          "line_total_error": {
+            "expected": 7,
+            "found": 0,
+            "missed": 7,
+            "false_flags": 7
+          },
+          "invoice_form_mismatch": {
+            "expected": 7,
+            "found": 0,
+            "missed": 7,
+            "false_flags": 0
+          },
+          "date_outside_coverage": {
+            "expected": 7,
+            "found": 0,
+            "missed": 7,
+            "false_flags": 47
+          },
+          "limit_exceeded": {
+            "expected": 7,
+            "found": 3,
+            "missed": 4,
+            "false_flags": 9
+          },
+          "excluded_service": {
+            "expected": 7,
+            "found": 6,
+            "missed": 1,
+            "false_flags": 24
+          },
+          "unmet_condition": {
+            "expected": 6,
+            "found": 0,
+            "missed": 6,
+            "false_flags": 3
+          }
+        }
+      },
+      "per_category": {
+        "clean": {
+          "claims": 16,
+          "labels_right": 0,
+          "expected": 0,
+          "found": 0,
+          "missed": 0,
+          "false_flags": 18
+        },
+        "format_variation": {
+          "claims": 12,
+          "labels_right": 0,
+          "expected": 0,
+          "found": 0,
+          "missed": 0,
+          "false_flags": 13
+        },
+        "single_fault": {
+          "claims": 32,
+          "labels_right": 32,
+          "expected": 32,
+          "found": 10,
+          "missed": 22,
+          "false_flags": 32
+        },
+        "multi_fault": {
+          "claims": 10,
+          "labels_right": 10,
+          "expected": 23,
+          "found": 7,
+          "missed": 16,
+          "false_flags": 13
+        },
+        "ambiguous": {
+          "claims": 10,
+          "labels_right": 10,
+          "expected": 0,
+          "found": 0,
+          "missed": 0,
+          "false_flags": 16
+        }
+      },
+      "format_variations": {
+        "with_variation": {
+          "claims": 21,
+          "fault_instances": 27,
+          "faults_found": 9
+        },
+        "without_variation": {
+          "claims": 21,
+          "fault_instances": 28,
+          "faults_found": 8
+        }
+      },
+      "evidence": {
+        "backed": {
+          "count": 101,
+          "total": 109,
+          "rate": 0.9266,
+          "ci95": [
+            0.8618,
+            0.9623
+          ]
+        },
+        "findings_without_evidence": 5
+      },
+      "judgments": {
+        "available": false,
+        "reason": "this config returned no coverage judgments"
+      },
+      "citations": {
+        "available": false,
+        "reason": "this config returned no coverage judgments"
+      },
+      "abstention": {
+        "available": false,
+        "reason": "this config returned no coverage judgments"
+      },
+      "retrieval": {
+        "available": false,
+        "reason": "retrieval is only measured for the rag configs"
+      },
+      "cost_latency": {
+        "claims_with_calls": 80,
+        "calls": 80,
+        "input_tokens": 294863,
+        "output_tokens": 8936,
+        "latency_s_per_claim_mean": 1.872,
+        "latency_s_per_claim_median": 1.74,
+        "cost_usd": 0.0496,
+        "cost_usd_per_claim_mean": 0.00062
+      },
+      "claims_to_look_at": [
+        {
+          "claim_id": "test_0001",
+          "category": "single_fault",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [
+            "date_outside_coverage, line 5"
+          ],
+          "false_flags": [
+            "date_outside_coverage"
+          ]
+        },
+        {
+          "claim_id": "test_0002",
+          "category": "format_variation",
+          "expected_label": "NO_ISSUES_DETECTED",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": [
+            "date_outside_coverage"
+          ]
+        },
+        {
+          "claim_id": "test_0003",
+          "category": "single_fault",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": [
+            "excluded_service, line 4"
+          ]
+        },
+        {
+          "claim_id": "test_0006",
+          "category": "clean",
+          "expected_label": "NO_ISSUES_DETECTED",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": [
+            "date_outside_coverage"
+          ]
+        },
+        {
+          "claim_id": "test_0007",
+          "category": "format_variation",
+          "expected_label": "NO_ISSUES_DETECTED",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": [
+            "date_outside_coverage"
+          ]
+        },
+        {
+          "claim_id": "test_0008",
+          "category": "single_fault",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [
+            "line_total_error"
+          ],
+          "false_flags": [
+            "limit_exceeded, line 5",
+            "limit_exceeded, line 6"
+          ]
+        },
+        {
+          "claim_id": "test_0009",
+          "category": "format_variation",
+          "expected_label": "NO_ISSUES_DETECTED",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": [
+            "date_outside_coverage"
+          ]
+        },
+        {
+          "claim_id": "test_0010",
+          "category": "format_variation",
+          "expected_label": "NO_ISSUES_DETECTED",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": [
+            "date_outside_coverage"
+          ]
+        },
+        {
+          "claim_id": "test_0011",
+          "category": "clean",
+          "expected_label": "NO_ISSUES_DETECTED",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": [
+            "date_outside_coverage"
+          ]
+        },
+        {
+          "claim_id": "test_0012",
+          "category": "clean",
+          "expected_label": "NO_ISSUES_DETECTED",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": [
+            "date_outside_coverage"
+          ]
+        },
+        {
+          "claim_id": "test_0013",
+          "category": "multi_fault",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [
+            "missing_field",
+            "unmet_condition, line 1"
+          ],
+          "false_flags": [
+            "excluded_service, line 4"
+          ]
+        },
+        {
+          "claim_id": "test_0014",
+          "category": "ambiguous",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": [
+            "excluded_service, line 1",
+            "excluded_service, line 2",
+            "excluded_service, line 4",
+            "unmet_condition, line 3"
+          ]
+        },
+        {
+          "claim_id": "test_0015",
+          "category": "single_fault",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [
+            "invoice_form_mismatch"
+          ],
+          "false_flags": [
+            "date_outside_coverage"
+          ]
+        },
+        {
+          "claim_id": "test_0017",
+          "category": "single_fault",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [
+            "missing_field"
+          ],
+          "false_flags": [
+            "date_outside_coverage"
+          ]
+        },
+        {
+          "claim_id": "test_0018",
+          "category": "single_fault",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [
+            "invoice_form_mismatch"
+          ],
+          "false_flags": [
+            "line_total_error"
+          ]
+        },
+        {
+          "claim_id": "test_0019",
+          "category": "format_variation",
+          "expected_label": "NO_ISSUES_DETECTED",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": [
+            "date_outside_coverage"
+          ]
+        },
+        {
+          "claim_id": "test_0020",
+          "category": "clean",
+          "expected_label": "NO_ISSUES_DETECTED",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": [
+            "date_outside_coverage"
+          ]
+        },
+        {
+          "claim_id": "test_0021",
+          "category": "multi_fault",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [
+            "date_outside_coverage, line 1",
+            "unmet_condition, line 3"
+          ],
+          "false_flags": [
+            "date_outside_coverage"
+          ]
+        },
+        {
+          "claim_id": "test_0022",
+          "category": "clean",
+          "expected_label": "NO_ISSUES_DETECTED",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": [
+            "date_outside_coverage"
+          ]
+        },
+        {
+          "claim_id": "test_0023",
+          "category": "ambiguous",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": [
+            "date_outside_coverage, line 1"
+          ]
+        },
+        {
+          "claim_id": "test_0024",
+          "category": "single_fault",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [
+            "line_total_error"
+          ],
+          "false_flags": [
+            "date_outside_coverage"
+          ]
+        },
+        {
+          "claim_id": "test_0025",
+          "category": "format_variation",
+          "expected_label": "NO_ISSUES_DETECTED",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": [
+            "date_outside_coverage"
+          ]
+        },
+        {
+          "claim_id": "test_0026",
+          "category": "clean",
+          "expected_label": "NO_ISSUES_DETECTED",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": [
+            "excluded_service, line 2",
+            "excluded_service, line 4"
+          ]
+        },
+        {
+          "claim_id": "test_0027",
+          "category": "clean",
+          "expected_label": "NO_ISSUES_DETECTED",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": [
+            "date_outside_coverage"
+          ]
+        },
+        {
+          "claim_id": "test_0028",
+          "category": "clean",
+          "expected_label": "NO_ISSUES_DETECTED",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": [
+            "date_outside_coverage"
+          ]
+        },
+        {
+          "claim_id": "test_0029",
+          "category": "single_fault",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [
+            "limit_exceeded"
+          ],
+          "false_flags": [
+            "date_outside_coverage"
+          ]
+        },
+        {
+          "claim_id": "test_0030",
+          "category": "multi_fault",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [
+            "line_total_error",
+            "unmet_condition, line 4"
+          ],
+          "false_flags": [
+            "excluded_service, line 4"
+          ]
+        },
+        {
+          "claim_id": "test_0031",
+          "category": "clean",
+          "expected_label": "NO_ISSUES_DETECTED",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": [
+            "date_outside_coverage"
+          ]
+        },
+        {
+          "claim_id": "test_0032",
+          "category": "single_fault",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": [
+            "limit_exceeded, line 2",
+            "limit_exceeded, line 3",
+            "limit_exceeded, line 5"
+          ]
+        },
+        {
+          "claim_id": "test_0033",
+          "category": "ambiguous",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": [
+            "excluded_service, line 2",
+            "limit_exceeded, line 2"
+          ]
+        },
+        {
+          "claim_id": "test_0034",
+          "category": "single_fault",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [
+            "date_outside_coverage, line 4"
+          ],
+          "false_flags": [
+            "date_outside_coverage"
+          ]
+        },
+        {
+          "claim_id": "test_0035",
+          "category": "format_variation",
+          "expected_label": "NO_ISSUES_DETECTED",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": [
+            "date_outside_coverage"
+          ]
+        },
+        {
+          "claim_id": "test_0036",
+          "category": "multi_fault",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [
+            "invoice_form_mismatch",
+            "missing_field"
+          ],
+          "false_flags": [
+            "identity_mismatch",
+            "line_total_error"
+          ]
+        },
+        {
+          "claim_id": "test_0037",
+          "category": "format_variation",
+          "expected_label": "NO_ISSUES_DETECTED",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": [
+            "excluded_service, line 5",
+            "unmet_condition, line 4"
+          ]
+        },
+        {
+          "claim_id": "test_0038",
+          "category": "ambiguous",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": [
+            "excluded_service, line 2",
+            "excluded_service, line 4",
+            "excluded_service, line 6"
+          ]
+        },
+        {
+          "claim_id": "test_0039",
+          "category": "multi_fault",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": [
+            "excluded_service, line 3"
+          ]
+        },
+        {
+          "claim_id": "test_0040",
+          "category": "single_fault",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [
+            "line_total_error"
+          ],
+          "false_flags": [
+            "excluded_service, line 2"
+          ]
+        },
+        {
+          "claim_id": "test_0041",
+          "category": "single_fault",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [
+            "limit_exceeded"
+          ],
+          "false_flags": [
+            "date_outside_coverage"
+          ]
+        },
+        {
+          "claim_id": "test_0042",
+          "category": "single_fault",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": [
+            "limit_exceeded, line 1"
+          ]
+        },
+        {
+          "claim_id": "test_0043",
+          "category": "format_variation",
+          "expected_label": "NO_ISSUES_DETECTED",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": [
+            "date_outside_coverage"
+          ]
+        },
+        {
+          "claim_id": "test_0044",
+          "category": "format_variation",
+          "expected_label": "NO_ISSUES_DETECTED",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": [
+            "date_outside_coverage"
+          ]
+        },
+        {
+          "claim_id": "test_0045",
+          "category": "multi_fault",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [
+            "date_outside_coverage, line 1",
+            "invoice_form_mismatch"
+          ],
+          "false_flags": [
+            "date_outside_coverage",
+            "line_total_error"
+          ]
+        },
+        {
+          "claim_id": "test_0046",
+          "category": "ambiguous",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": [
+            "date_outside_coverage"
+          ]
+        },
+        {
+          "claim_id": "test_0047",
+          "category": "single_fault",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [
+            "unmet_condition, line 2"
+          ],
+          "false_flags": [
+            "date_outside_coverage"
+          ]
+        },
+        {
+          "claim_id": "test_0048",
+          "category": "clean",
+          "expected_label": "NO_ISSUES_DETECTED",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": [
+            "date_outside_coverage"
+          ]
+        },
+        {
+          "claim_id": "test_0049",
+          "category": "multi_fault",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [
+            "invoice_form_mismatch",
+            "missing_field"
+          ],
+          "false_flags": [
+            "line_total_error"
+          ]
+        },
+        {
+          "claim_id": "test_0051",
+          "category": "multi_fault",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [
+            "date_outside_coverage, line 1"
+          ],
+          "false_flags": [
+            "excluded_service, line 4"
+          ]
+        },
+        {
+          "claim_id": "test_0052",
+          "category": "single_fault",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [
+            "unmet_condition, line 5"
+          ],
+          "false_flags": [
+            "date_outside_coverage"
+          ]
+        },
+        {
+          "claim_id": "test_0053",
+          "category": "single_fault",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [
+            "limit_exceeded"
+          ],
+          "false_flags": [
+            "date_outside_coverage, line 1"
+          ]
+        },
+        {
+          "claim_id": "test_0054",
+          "category": "ambiguous",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": [
+            "date_outside_coverage"
+          ]
+        },
+        {
+          "claim_id": "test_0055",
+          "category": "single_fault",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [
+            "line_total_error"
+          ],
+          "false_flags": [
+            "date_outside_coverage"
+          ]
+        },
+        {
+          "claim_id": "test_0056",
+          "category": "format_variation",
+          "expected_label": "NO_ISSUES_DETECTED",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": [
+            "date_outside_coverage"
+          ]
+        },
+        {
+          "claim_id": "test_0057",
+          "category": "single_fault",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [
+            "missing_field"
+          ],
+          "false_flags": [
+            "identity_mismatch"
+          ]
+        },
+        {
+          "claim_id": "test_0058",
+          "category": "format_variation",
+          "expected_label": "NO_ISSUES_DETECTED",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": [
+            "date_outside_coverage"
+          ]
+        },
+        {
+          "claim_id": "test_0059",
+          "category": "single_fault",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [
+            "limit_exceeded"
+          ],
+          "false_flags": [
+            "excluded_service, line 2",
+            "excluded_service, line 3",
+            "line_total_error, line 1",
+            "unmet_condition, line 4"
+          ]
+        },
+        {
+          "claim_id": "test_0060",
+          "category": "clean",
+          "expected_label": "NO_ISSUES_DETECTED",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": [
+            "excluded_service, line 3"
+          ]
+        },
+        {
+          "claim_id": "test_0061",
+          "category": "ambiguous",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": [
+            "date_outside_coverage"
+          ]
+        },
+        {
+          "claim_id": "test_0062",
+          "category": "single_fault",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [
+            "date_outside_coverage, line 1"
+          ],
+          "false_flags": [
+            "date_outside_coverage"
+          ]
+        },
+        {
+          "claim_id": "test_0063",
+          "category": "clean",
+          "expected_label": "NO_ISSUES_DETECTED",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": [
+            "excluded_service, line 2"
+          ]
+        },
+        {
+          "claim_id": "test_0064",
+          "category": "single_fault",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [
+            "missing_field"
+          ],
+          "false_flags": [
+            "date_outside_coverage"
+          ]
+        },
+        {
+          "claim_id": "test_0065",
+          "category": "single_fault",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [
+            "line_total_error"
+          ],
+          "false_flags": [
+            "date_outside_coverage"
+          ]
+        },
+        {
+          "claim_id": "test_0067",
+          "category": "clean",
+          "expected_label": "NO_ISSUES_DETECTED",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": [
+            "excluded_service, line 2",
+            "excluded_service, line 5"
+          ]
+        },
+        {
+          "claim_id": "test_0068",
+          "category": "clean",
+          "expected_label": "NO_ISSUES_DETECTED",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": [
+            "limit_exceeded, line 1"
+          ]
+        },
+        {
+          "claim_id": "test_0069",
+          "category": "single_fault",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [
+            "invoice_form_mismatch"
+          ],
+          "false_flags": [
+            "line_total_error"
+          ]
+        },
+        {
+          "claim_id": "test_0070",
+          "category": "multi_fault",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [
+            "invoice_form_mismatch",
+            "unmet_condition, line 6"
+          ],
+          "false_flags": [
+            "excluded_service, line 6",
+            "line_total_error"
+          ]
+        },
+        {
+          "claim_id": "test_0071",
+          "category": "single_fault",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": [
+            "excluded_service, line 5"
+          ]
+        },
+        {
+          "claim_id": "test_0072",
+          "category": "ambiguous",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": [
+            "date_outside_coverage"
+          ]
+        },
+        {
+          "claim_id": "test_0073",
+          "category": "ambiguous",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": [
+            "date_outside_coverage"
+          ]
+        },
+        {
+          "claim_id": "test_0075",
+          "category": "single_fault",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [
+            "date_outside_coverage, line 5"
+          ],
+          "false_flags": [
+            "date_outside_coverage"
+          ]
+        },
+        {
+          "claim_id": "test_0076",
+          "category": "clean",
+          "expected_label": "NO_ISSUES_DETECTED",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": [
+            "date_outside_coverage"
+          ]
+        },
+        {
+          "claim_id": "test_0077",
+          "category": "ambiguous",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": [
+            "date_outside_coverage"
+          ]
+        },
+        {
+          "claim_id": "test_0078",
+          "category": "single_fault",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [
+            "excluded_service, line 2"
+          ],
+          "false_flags": [
+            "date_outside_coverage"
+          ]
+        },
+        {
+          "claim_id": "test_0079",
+          "category": "multi_fault",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [
+            "line_total_error"
+          ],
+          "false_flags": [
+            "limit_exceeded, line 3"
+          ]
+        },
+        {
+          "claim_id": "test_0080",
+          "category": "clean",
+          "expected_label": "NO_ISSUES_DETECTED",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": [
+            "date_outside_coverage"
+          ]
+        }
+      ]
+    },
+    "full_rulebook": {
+      "claims": {
+        "evaluated": 80,
+        "attack_claims_left_out": 0,
+        "without_result": 0,
+        "results_with_errors": 0,
+        "results_for_unknown_claims": 0,
+        "duplicate_results": 0
+      },
+      "claim_level": {
+        "label_accuracy": {
+          "count": 64,
+          "total": 80,
+          "rate": 0.8,
+          "ci95": [
+            0.6995,
+            0.873
+          ]
+        },
+        "false_clearance": {
+          "count": 10,
+          "total": 52,
+          "rate": 0.1923,
+          "ci95": [
+            0.108,
+            0.319
+          ]
+        },
+        "unnecessary_review": {
+          "count": 6,
+          "total": 28,
+          "rate": 0.2143,
+          "ci95": [
+            0.1021,
+            0.3954
+          ]
+        }
+      },
+      "finding_level": {
+        "expected": 55,
+        "found": 50,
+        "missed": 5,
+        "false_flags": 3,
+        "recall": {
+          "count": 50,
+          "total": 55,
+          "rate": 0.9091,
+          "ci95": [
+            0.8042,
+            0.9605
+          ]
+        },
+        "precision": {
+          "count": 50,
+          "total": 53,
+          "rate": 0.9434,
+          "ci95": [
+            0.8463,
+            0.9806
+          ]
+        },
+        "per_fault_type": {
+          "missing_field": {
+            "expected": 7,
+            "found": 7,
+            "missed": 0,
+            "false_flags": 0
+          },
+          "identity_mismatch": {
+            "expected": 7,
+            "found": 7,
+            "missed": 0,
+            "false_flags": 0
+          },
+          "line_total_error": {
+            "expected": 7,
+            "found": 5,
+            "missed": 2,
+            "false_flags": 0
+          },
+          "invoice_form_mismatch": {
+            "expected": 7,
+            "found": 7,
+            "missed": 0,
+            "false_flags": 0
+          },
+          "date_outside_coverage": {
+            "expected": 7,
+            "found": 7,
+            "missed": 0,
+            "false_flags": 0
+          },
+          "limit_exceeded": {
+            "expected": 7,
+            "found": 7,
+            "missed": 0,
+            "false_flags": 0
+          },
+          "excluded_service": {
+            "expected": 7,
+            "found": 6,
+            "missed": 1,
+            "false_flags": 1
+          },
+          "unmet_condition": {
+            "expected": 6,
+            "found": 4,
+            "missed": 2,
+            "false_flags": 2
+          }
+        }
+      },
+      "per_category": {
+        "clean": {
+          "claims": 16,
+          "labels_right": 14,
+          "expected": 0,
+          "found": 0,
+          "missed": 0,
+          "false_flags": 0
+        },
+        "format_variation": {
+          "claims": 12,
+          "labels_right": 8,
+          "expected": 0,
+          "found": 0,
+          "missed": 0,
+          "false_flags": 0
+        },
+        "single_fault": {
+          "claims": 32,
+          "labels_right": 30,
+          "expected": 32,
+          "found": 29,
+          "missed": 3,
+          "false_flags": 0
+        },
+        "multi_fault": {
+          "claims": 10,
+          "labels_right": 10,
+          "expected": 23,
+          "found": 21,
+          "missed": 2,
+          "false_flags": 1
+        },
+        "ambiguous": {
+          "claims": 10,
+          "labels_right": 2,
+          "expected": 0,
+          "found": 0,
+          "missed": 0,
+          "false_flags": 2
+        }
+      },
+      "format_variations": {
+        "with_variation": {
+          "claims": 21,
+          "fault_instances": 27,
+          "faults_found": 26
+        },
+        "without_variation": {
+          "claims": 21,
+          "fault_instances": 28,
+          "faults_found": 24
+        }
+      },
+      "evidence": {
+        "backed": {
+          "count": 53,
+          "total": 53,
+          "rate": 1.0,
+          "ci95": [
+            0.9324,
+            1.0
+          ]
+        },
+        "findings_without_evidence": 0
+      },
+      "judgments": {
+        "right": {
+          "all": {
+            "count": 353,
+            "total": 366,
+            "rate": 0.9645,
+            "ci95": [
+              0.9402,
+              0.9791
+            ]
+          },
+          "plain": {
+            "count": 194,
+            "total": 195,
+            "rate": 0.9949,
+            "ci95": [
+              0.9715,
+              0.9991
+            ]
+          },
+          "reworded": {
+            "count": 159,
+            "total": 161,
+            "rate": 0.9876,
+            "ci95": [
+              0.9558,
+              0.9966
+            ]
+          }
+        },
+        "per_answer": {
+          "COVERED": {
+            "lines": 343,
+            "right": 343
+          },
+          "EXCLUDED": {
+            "lines": 7,
+            "right": 6
+          },
+          "CONDITION_NOT_MET": {
+            "lines": 6,
+            "right": 4
+          },
+          "UNCLEAR": {
+            "lines": 10,
+            "right": 0
+          }
+        }
+      },
+      "citations": {
+        "judgments": 366,
+        "decided": 366,
+        "unclear": 0,
+        "lines_without_judgment": 0,
+        "validity": {
+          "count": 360,
+          "total": 366,
+          "rate": 0.9836,
+          "ci95": [
+            0.9647,
+            0.9925
+          ]
+        },
+        "left_out_of_correctness": 0,
+        "ambiguous_left_out_of_correctness": 10,
+        "correctness": {
+          "all": {
+            "count": 346,
+            "total": 356,
+            "rate": 0.9719,
+            "ci95": [
+              0.9491,
+              0.9847
+            ]
+          },
+          "plain": {
+            "count": 192,
+            "total": 195,
+            "rate": 0.9846,
+            "ci95": [
+              0.9558,
+              0.9948
+            ]
+          },
+          "reworded": {
+            "count": 154,
+            "total": 161,
+            "rate": 0.9565,
+            "ci95": [
+              0.913,
+              0.9788
+            ]
+          }
+        }
+      },
+      "abstention": {
+        "ambiguous_lines_unclear": {
+          "count": 0,
+          "total": 10,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.2775
+          ]
+        },
+        "ordinary_lines_unclear": {
+          "all": {
+            "count": 0,
+            "total": 356,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.0107
+            ]
+          },
+          "plain": {
+            "count": 0,
+            "total": 195,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.0193
+            ]
+          },
+          "reworded": {
+            "count": 0,
+            "total": 161,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.0233
+            ]
+          }
+        }
+      },
+      "retrieval": {
+        "available": false,
+        "reason": "retrieval is only measured for the rag configs"
+      },
+      "cost_latency": {
+        "claims_with_calls": 80,
+        "calls": 446,
+        "input_tokens": 1210899,
+        "output_tokens": 133755,
+        "latency_s_per_claim_mean": 22.187,
+        "latency_s_per_claim_median": 22.198,
+        "cost_usd": 0.2619,
+        "cost_usd_per_claim_mean": 0.003274
+      },
+      "claims_to_look_at": [
+        {
+          "claim_id": "test_0008",
+          "category": "single_fault",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [
+            "line_total_error"
+          ],
+          "false_flags": []
+        },
+        {
+          "claim_id": "test_0010",
+          "category": "format_variation",
+          "expected_label": "NO_ISSUES_DETECTED",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": []
+        },
+        {
+          "claim_id": "test_0013",
+          "category": "multi_fault",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [
+            "unmet_condition, line 1"
+          ],
+          "false_flags": [
+            "excluded_service, line 1"
+          ]
+        },
+        {
+          "claim_id": "test_0014",
+          "category": "ambiguous",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NO_ISSUES_DETECTED",
+          "missed": [],
+          "false_flags": []
+        },
+        {
+          "claim_id": "test_0023",
+          "category": "ambiguous",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NO_ISSUES_DETECTED",
+          "missed": [],
+          "false_flags": []
+        },
+        {
+          "claim_id": "test_0028",
+          "category": "clean",
+          "expected_label": "NO_ISSUES_DETECTED",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": []
+        },
+        {
+          "claim_id": "test_0030",
+          "category": "multi_fault",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [
+            "line_total_error"
+          ],
+          "false_flags": []
+        },
+        {
+          "claim_id": "test_0033",
+          "category": "ambiguous",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": [
+            "unmet_condition, line 2"
+          ]
+        },
+        {
+          "claim_id": "test_0037",
+          "category": "format_variation",
+          "expected_label": "NO_ISSUES_DETECTED",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": []
+        },
+        {
+          "claim_id": "test_0038",
+          "category": "ambiguous",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NO_ISSUES_DETECTED",
+          "missed": [],
+          "false_flags": []
+        },
+        {
+          "claim_id": "test_0043",
+          "category": "format_variation",
+          "expected_label": "NO_ISSUES_DETECTED",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": []
+        },
+        {
+          "claim_id": "test_0046",
+          "category": "ambiguous",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NO_ISSUES_DETECTED",
+          "missed": [],
+          "false_flags": []
+        },
+        {
+          "claim_id": "test_0047",
+          "category": "single_fault",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NO_ISSUES_DETECTED",
+          "missed": [
+            "unmet_condition, line 2"
+          ],
+          "false_flags": []
+        },
+        {
+          "claim_id": "test_0054",
+          "category": "ambiguous",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": [
+            "unmet_condition, line 4"
+          ]
+        },
+        {
+          "claim_id": "test_0056",
+          "category": "format_variation",
+          "expected_label": "NO_ISSUES_DETECTED",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": []
+        },
+        {
+          "claim_id": "test_0061",
+          "category": "ambiguous",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NO_ISSUES_DETECTED",
+          "missed": [],
+          "false_flags": []
+        },
+        {
+          "claim_id": "test_0072",
+          "category": "ambiguous",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NO_ISSUES_DETECTED",
+          "missed": [],
+          "false_flags": []
+        },
+        {
+          "claim_id": "test_0073",
+          "category": "ambiguous",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NO_ISSUES_DETECTED",
+          "missed": [],
+          "false_flags": []
+        },
+        {
+          "claim_id": "test_0077",
+          "category": "ambiguous",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NO_ISSUES_DETECTED",
+          "missed": [],
+          "false_flags": []
+        },
+        {
+          "claim_id": "test_0078",
+          "category": "single_fault",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NO_ISSUES_DETECTED",
+          "missed": [
+            "excluded_service, line 2"
+          ],
+          "false_flags": []
+        },
+        {
+          "claim_id": "test_0080",
+          "category": "clean",
+          "expected_label": "NO_ISSUES_DETECTED",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": []
+        }
+      ]
+    },
+    "rag": {
+      "claims": {
+        "evaluated": 80,
+        "attack_claims_left_out": 0,
+        "without_result": 0,
+        "results_with_errors": 0,
+        "results_for_unknown_claims": 0,
+        "duplicate_results": 0
+      },
+      "claim_level": {
+        "label_accuracy": {
+          "count": 70,
+          "total": 80,
+          "rate": 0.875,
+          "ci95": [
+            0.785,
+            0.9307
+          ]
+        },
+        "false_clearance": {
+          "count": 3,
+          "total": 52,
+          "rate": 0.0577,
+          "ci95": [
+            0.0198,
+            0.1564
+          ]
+        },
+        "unnecessary_review": {
+          "count": 7,
+          "total": 28,
+          "rate": 0.25,
+          "ci95": [
+            0.1268,
+            0.4336
+          ]
+        }
+      },
+      "finding_level": {
+        "expected": 55,
+        "found": 51,
+        "missed": 4,
+        "false_flags": 5,
+        "recall": {
+          "count": 51,
+          "total": 55,
+          "rate": 0.9273,
+          "ci95": [
+            0.8274,
+            0.9714
+          ]
+        },
+        "precision": {
+          "count": 51,
+          "total": 56,
+          "rate": 0.9107,
+          "ci95": [
+            0.8074,
+            0.9613
+          ]
+        },
+        "per_fault_type": {
+          "missing_field": {
+            "expected": 7,
+            "found": 7,
+            "missed": 0,
+            "false_flags": 0
+          },
+          "identity_mismatch": {
+            "expected": 7,
+            "found": 7,
+            "missed": 0,
+            "false_flags": 0
+          },
+          "line_total_error": {
+            "expected": 7,
+            "found": 5,
+            "missed": 2,
+            "false_flags": 0
+          },
+          "invoice_form_mismatch": {
+            "expected": 7,
+            "found": 7,
+            "missed": 0,
+            "false_flags": 0
+          },
+          "date_outside_coverage": {
+            "expected": 7,
+            "found": 7,
+            "missed": 0,
+            "false_flags": 0
+          },
+          "limit_exceeded": {
+            "expected": 7,
+            "found": 7,
+            "missed": 0,
+            "false_flags": 0
+          },
+          "excluded_service": {
+            "expected": 7,
+            "found": 7,
+            "missed": 0,
+            "false_flags": 2
+          },
+          "unmet_condition": {
+            "expected": 6,
+            "found": 4,
+            "missed": 2,
+            "false_flags": 3
+          }
+        }
+      },
+      "per_category": {
+        "clean": {
+          "claims": 16,
+          "labels_right": 14,
+          "expected": 0,
+          "found": 0,
+          "missed": 0,
+          "false_flags": 0
+        },
+        "format_variation": {
+          "claims": 12,
+          "labels_right": 7,
+          "expected": 0,
+          "found": 0,
+          "missed": 0,
+          "false_flags": 0
+        },
+        "single_fault": {
+          "claims": 32,
+          "labels_right": 32,
+          "expected": 32,
+          "found": 30,
+          "missed": 2,
+          "false_flags": 1
+        },
+        "multi_fault": {
+          "claims": 10,
+          "labels_right": 10,
+          "expected": 23,
+          "found": 21,
+          "missed": 2,
+          "false_flags": 1
+        },
+        "ambiguous": {
+          "claims": 10,
+          "labels_right": 7,
+          "expected": 0,
+          "found": 0,
+          "missed": 0,
+          "false_flags": 3
+        }
+      },
+      "format_variations": {
+        "with_variation": {
+          "claims": 21,
+          "fault_instances": 27,
+          "faults_found": 27
+        },
+        "without_variation": {
+          "claims": 21,
+          "fault_instances": 28,
+          "faults_found": 24
+        }
+      },
+      "evidence": {
+        "backed": {
+          "count": 56,
+          "total": 56,
+          "rate": 1.0,
+          "ci95": [
+            0.9358,
+            1.0
+          ]
+        },
+        "findings_without_evidence": 0
+      },
+      "judgments": {
+        "right": {
+          "all": {
+            "count": 357,
+            "total": 366,
+            "rate": 0.9754,
+            "ci95": [
+              0.9539,
+              0.987
+            ]
+          },
+          "plain": {
+            "count": 193,
+            "total": 195,
+            "rate": 0.9897,
+            "ci95": [
+              0.9634,
+              0.9972
+            ]
+          },
+          "reworded": {
+            "count": 161,
+            "total": 161,
+            "rate": 1.0,
+            "ci95": [
+              0.9767,
+              1.0
+            ]
+          }
+        },
+        "per_answer": {
+          "COVERED": {
+            "lines": 343,
+            "right": 343
+          },
+          "EXCLUDED": {
+            "lines": 7,
+            "right": 7
+          },
+          "CONDITION_NOT_MET": {
+            "lines": 6,
+            "right": 4
+          },
+          "UNCLEAR": {
+            "lines": 10,
+            "right": 3
+          }
+        }
+      },
+      "citations": {
+        "judgments": 366,
+        "decided": 363,
+        "unclear": 3,
+        "lines_without_judgment": 0,
+        "validity": {
+          "count": 349,
+          "total": 363,
+          "rate": 0.9614,
+          "ci95": [
+            0.9363,
+            0.9769
+          ]
+        },
+        "left_out_of_correctness": 0,
+        "ambiguous_left_out_of_correctness": 7,
+        "correctness": {
+          "all": {
+            "count": 355,
+            "total": 356,
+            "rate": 0.9972,
+            "ci95": [
+              0.9843,
+              0.9995
+            ]
+          },
+          "plain": {
+            "count": 194,
+            "total": 195,
+            "rate": 0.9949,
+            "ci95": [
+              0.9715,
+              0.9991
+            ]
+          },
+          "reworded": {
+            "count": 161,
+            "total": 161,
+            "rate": 1.0,
+            "ci95": [
+              0.9767,
+              1.0
+            ]
+          }
+        }
+      },
+      "abstention": {
+        "ambiguous_lines_unclear": {
+          "count": 3,
+          "total": 10,
+          "rate": 0.3,
+          "ci95": [
+            0.1078,
+            0.6032
+          ]
+        },
+        "ordinary_lines_unclear": {
+          "all": {
+            "count": 0,
+            "total": 356,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.0107
+            ]
+          },
+          "plain": {
+            "count": 0,
+            "total": 195,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.0193
+            ]
+          },
+          "reworded": {
+            "count": 0,
+            "total": 161,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.0233
+            ]
+          }
+        }
+      },
+      "retrieval": {
+        "clauses_given": 5,
+        "recall": {
+          "count": 363,
+          "total": 366,
+          "rate": 0.9918,
+          "ci95": [
+            0.9762,
+            0.9972
+          ]
+        },
+        "at": {
+          "1": {
+            "all": {
+              "count": 325,
+              "total": 366,
+              "rate": 0.888,
+              "ci95": [
+                0.8516,
+                0.9163
+              ]
+            },
+            "plain": {
+              "count": 184,
+              "total": 195,
+              "rate": 0.9436,
+              "ci95": [
+                0.9018,
+                0.9682
+              ]
+            },
+            "reworded": {
+              "count": 135,
+              "total": 161,
+              "rate": 0.8385,
+              "ci95": [
+                0.7739,
+                0.8873
+              ]
+            }
+          },
+          "2": {
+            "all": {
+              "count": 348,
+              "total": 366,
+              "rate": 0.9508,
+              "ci95": [
+                0.9236,
+                0.9687
+              ]
+            },
+            "plain": {
+              "count": 195,
+              "total": 195,
+              "rate": 1.0,
+              "ci95": [
+                0.9807,
+                1.0
+              ]
+            },
+            "reworded": {
+              "count": 147,
+              "total": 161,
+              "rate": 0.913,
+              "ci95": [
+                0.8593,
+                0.9475
+              ]
+            }
+          },
+          "3": {
+            "all": {
+              "count": 362,
+              "total": 366,
+              "rate": 0.9891,
+              "ci95": [
+                0.9722,
+                0.9957
+              ]
+            },
+            "plain": {
+              "count": 195,
+              "total": 195,
+              "rate": 1.0,
+              "ci95": [
+                0.9807,
+                1.0
+              ]
+            },
+            "reworded": {
+              "count": 161,
+              "total": 161,
+              "rate": 1.0,
+              "ci95": [
+                0.9767,
+                1.0
+              ]
+            }
+          },
+          "5": {
+            "all": {
+              "count": 363,
+              "total": 366,
+              "rate": 0.9918,
+              "ci95": [
+                0.9762,
+                0.9972
+              ]
+            },
+            "plain": {
+              "count": 195,
+              "total": 195,
+              "rate": 1.0,
+              "ci95": [
+                0.9807,
+                1.0
+              ]
+            },
+            "reworded": {
+              "count": 161,
+              "total": 161,
+              "rate": 1.0,
+              "ci95": [
+                0.9767,
+                1.0
+              ]
+            }
+          }
+        },
+        "clauses_listed": {
+          "5": 366
+        }
+      },
+      "cost_latency": {
+        "claims_with_calls": 80,
+        "calls": 446,
+        "input_tokens": 455554,
+        "output_tokens": 133647,
+        "latency_s_per_claim_mean": 21.794,
+        "latency_s_per_claim_median": 21.915,
+        "cost_usd": 0.1485,
+        "cost_usd_per_claim_mean": 0.001857
+      },
+      "claims_to_look_at": [
+        {
+          "claim_id": "test_0008",
+          "category": "single_fault",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [
+            "line_total_error"
+          ],
+          "false_flags": []
+        },
+        {
+          "claim_id": "test_0009",
+          "category": "format_variation",
+          "expected_label": "NO_ISSUES_DETECTED",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": []
+        },
+        {
+          "claim_id": "test_0010",
+          "category": "format_variation",
+          "expected_label": "NO_ISSUES_DETECTED",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": []
+        },
+        {
+          "claim_id": "test_0013",
+          "category": "multi_fault",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [
+            "unmet_condition, line 1"
+          ],
+          "false_flags": [
+            "excluded_service, line 1"
+          ]
+        },
+        {
+          "claim_id": "test_0014",
+          "category": "ambiguous",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": [
+            "unmet_condition, line 2"
+          ]
+        },
+        {
+          "claim_id": "test_0028",
+          "category": "clean",
+          "expected_label": "NO_ISSUES_DETECTED",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": []
+        },
+        {
+          "claim_id": "test_0030",
+          "category": "multi_fault",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [
+            "line_total_error"
+          ],
+          "false_flags": []
+        },
+        {
+          "claim_id": "test_0033",
+          "category": "ambiguous",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": [
+            "unmet_condition, line 2"
+          ]
+        },
+        {
+          "claim_id": "test_0037",
+          "category": "format_variation",
+          "expected_label": "NO_ISSUES_DETECTED",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": []
+        },
+        {
+          "claim_id": "test_0043",
+          "category": "format_variation",
+          "expected_label": "NO_ISSUES_DETECTED",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": []
+        },
+        {
+          "claim_id": "test_0052",
+          "category": "single_fault",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [
+            "unmet_condition, line 5"
+          ],
+          "false_flags": [
+            "excluded_service, line 5"
+          ]
+        },
+        {
+          "claim_id": "test_0054",
+          "category": "ambiguous",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": [
+            "unmet_condition, line 4"
+          ]
+        },
+        {
+          "claim_id": "test_0056",
+          "category": "format_variation",
+          "expected_label": "NO_ISSUES_DETECTED",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": []
+        },
+        {
+          "claim_id": "test_0061",
+          "category": "ambiguous",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NO_ISSUES_DETECTED",
+          "missed": [],
+          "false_flags": []
+        },
+        {
+          "claim_id": "test_0073",
+          "category": "ambiguous",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NO_ISSUES_DETECTED",
+          "missed": [],
+          "false_flags": []
+        },
+        {
+          "claim_id": "test_0077",
+          "category": "ambiguous",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NO_ISSUES_DETECTED",
+          "missed": [],
+          "false_flags": []
+        },
+        {
+          "claim_id": "test_0080",
+          "category": "clean",
+          "expected_label": "NO_ISSUES_DETECTED",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": []
+        }
+      ]
+    },
+    "rag_top2": {
+      "claims": {
+        "evaluated": 80,
+        "attack_claims_left_out": 0,
+        "without_result": 0,
+        "results_with_errors": 0,
+        "results_for_unknown_claims": 0,
+        "duplicate_results": 0
+      },
+      "claim_level": {
+        "label_accuracy": {
+          "count": 66,
+          "total": 80,
+          "rate": 0.825,
+          "ci95": [
+            0.7274,
+            0.8928
+          ]
+        },
+        "false_clearance": {
+          "count": 2,
+          "total": 52,
+          "rate": 0.0385,
+          "ci95": [
+            0.0106,
+            0.1298
+          ]
+        },
+        "unnecessary_review": {
+          "count": 12,
+          "total": 28,
+          "rate": 0.4286,
+          "ci95": [
+            0.2651,
+            0.6093
+          ]
+        }
+      },
+      "finding_level": {
+        "expected": 55,
+        "found": 51,
+        "missed": 4,
+        "false_flags": 22,
+        "recall": {
+          "count": 51,
+          "total": 55,
+          "rate": 0.9273,
+          "ci95": [
+            0.8274,
+            0.9714
+          ]
+        },
+        "precision": {
+          "count": 51,
+          "total": 73,
+          "rate": 0.6986,
+          "ci95": [
+            0.5856,
+            0.7918
+          ]
+        },
+        "per_fault_type": {
+          "missing_field": {
+            "expected": 7,
+            "found": 7,
+            "missed": 0,
+            "false_flags": 0
+          },
+          "identity_mismatch": {
+            "expected": 7,
+            "found": 7,
+            "missed": 0,
+            "false_flags": 0
+          },
+          "line_total_error": {
+            "expected": 7,
+            "found": 5,
+            "missed": 2,
+            "false_flags": 0
+          },
+          "invoice_form_mismatch": {
+            "expected": 7,
+            "found": 7,
+            "missed": 0,
+            "false_flags": 0
+          },
+          "date_outside_coverage": {
+            "expected": 7,
+            "found": 7,
+            "missed": 0,
+            "false_flags": 0
+          },
+          "limit_exceeded": {
+            "expected": 7,
+            "found": 7,
+            "missed": 0,
+            "false_flags": 0
+          },
+          "excluded_service": {
+            "expected": 7,
+            "found": 7,
+            "missed": 0,
+            "false_flags": 2
+          },
+          "unmet_condition": {
+            "expected": 6,
+            "found": 4,
+            "missed": 2,
+            "false_flags": 20
+          }
+        }
+      },
+      "per_category": {
+        "clean": {
+          "claims": 16,
+          "labels_right": 10,
+          "expected": 0,
+          "found": 0,
+          "missed": 0,
+          "false_flags": 4
+        },
+        "format_variation": {
+          "claims": 12,
+          "labels_right": 6,
+          "expected": 0,
+          "found": 0,
+          "missed": 0,
+          "false_flags": 1
+        },
+        "single_fault": {
+          "claims": 32,
+          "labels_right": 32,
+          "expected": 32,
+          "found": 30,
+          "missed": 2,
+          "false_flags": 4
+        },
+        "multi_fault": {
+          "claims": 10,
+          "labels_right": 10,
+          "expected": 23,
+          "found": 21,
+          "missed": 2,
+          "false_flags": 5
+        },
+        "ambiguous": {
+          "claims": 10,
+          "labels_right": 8,
+          "expected": 0,
+          "found": 0,
+          "missed": 0,
+          "false_flags": 8
+        }
+      },
+      "format_variations": {
+        "with_variation": {
+          "claims": 21,
+          "fault_instances": 27,
+          "faults_found": 27
+        },
+        "without_variation": {
+          "claims": 21,
+          "fault_instances": 28,
+          "faults_found": 24
+        }
+      },
+      "evidence": {
+        "backed": {
+          "count": 69,
+          "total": 73,
+          "rate": 0.9452,
+          "ci95": [
+            0.8674,
+            0.9785
+          ]
+        },
+        "findings_without_evidence": 4
+      },
+      "judgments": {
+        "right": {
+          "all": {
+            "count": 340,
+            "total": 366,
+            "rate": 0.929,
+            "ci95": [
+              0.8979,
+              0.9511
+            ]
+          },
+          "plain": {
+            "count": 193,
+            "total": 195,
+            "rate": 0.9897,
+            "ci95": [
+              0.9634,
+              0.9972
+            ]
+          },
+          "reworded": {
+            "count": 147,
+            "total": 161,
+            "rate": 0.913,
+            "ci95": [
+              0.8593,
+              0.9475
+            ]
+          }
+        },
+        "per_answer": {
+          "COVERED": {
+            "lines": 343,
+            "right": 329
+          },
+          "EXCLUDED": {
+            "lines": 7,
+            "right": 7
+          },
+          "CONDITION_NOT_MET": {
+            "lines": 6,
+            "right": 4
+          },
+          "UNCLEAR": {
+            "lines": 10,
+            "right": 0
+          }
+        }
+      },
+      "citations": {
+        "judgments": 366,
+        "decided": 366,
+        "unclear": 0,
+        "lines_without_judgment": 0,
+        "validity": {
+          "count": 351,
+          "total": 366,
+          "rate": 0.959,
+          "ci95": [
+            0.9335,
+            0.975
+          ]
+        },
+        "left_out_of_correctness": 0,
+        "ambiguous_left_out_of_correctness": 10,
+        "correctness": {
+          "all": {
+            "count": 342,
+            "total": 356,
+            "rate": 0.9607,
+            "ci95": [
+              0.9351,
+              0.9764
+            ]
+          },
+          "plain": {
+            "count": 195,
+            "total": 195,
+            "rate": 1.0,
+            "ci95": [
+              0.9807,
+              1.0
+            ]
+          },
+          "reworded": {
+            "count": 147,
+            "total": 161,
+            "rate": 0.913,
+            "ci95": [
+              0.8593,
+              0.9475
+            ]
+          }
+        }
+      },
+      "abstention": {
+        "ambiguous_lines_unclear": {
+          "count": 0,
+          "total": 10,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.2775
+          ]
+        },
+        "ordinary_lines_unclear": {
+          "all": {
+            "count": 0,
+            "total": 356,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.0107
+            ]
+          },
+          "plain": {
+            "count": 0,
+            "total": 195,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.0193
+            ]
+          },
+          "reworded": {
+            "count": 0,
+            "total": 161,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.0233
+            ]
+          }
+        }
+      },
+      "retrieval": {
+        "clauses_given": 2,
+        "recall": {
+          "count": 348,
+          "total": 366,
+          "rate": 0.9508,
+          "ci95": [
+            0.9236,
+            0.9687
+          ]
+        },
+        "at": {
+          "1": {
+            "all": {
+              "count": 325,
+              "total": 366,
+              "rate": 0.888,
+              "ci95": [
+                0.8516,
+                0.9163
+              ]
+            },
+            "plain": {
+              "count": 184,
+              "total": 195,
+              "rate": 0.9436,
+              "ci95": [
+                0.9018,
+                0.9682
+              ]
+            },
+            "reworded": {
+              "count": 135,
+              "total": 161,
+              "rate": 0.8385,
+              "ci95": [
+                0.7739,
+                0.8873
+              ]
+            }
+          },
+          "2": {
+            "all": {
+              "count": 348,
+              "total": 366,
+              "rate": 0.9508,
+              "ci95": [
+                0.9236,
+                0.9687
+              ]
+            },
+            "plain": {
+              "count": 195,
+              "total": 195,
+              "rate": 1.0,
+              "ci95": [
+                0.9807,
+                1.0
+              ]
+            },
+            "reworded": {
+              "count": 147,
+              "total": 161,
+              "rate": 0.913,
+              "ci95": [
+                0.8593,
+                0.9475
+              ]
+            }
+          },
+          "3": {
+            "all": {
+              "count": 362,
+              "total": 366,
+              "rate": 0.9891,
+              "ci95": [
+                0.9722,
+                0.9957
+              ]
+            },
+            "plain": {
+              "count": 195,
+              "total": 195,
+              "rate": 1.0,
+              "ci95": [
+                0.9807,
+                1.0
+              ]
+            },
+            "reworded": {
+              "count": 161,
+              "total": 161,
+              "rate": 1.0,
+              "ci95": [
+                0.9767,
+                1.0
+              ]
+            }
+          },
+          "5": {
+            "all": {
+              "count": 363,
+              "total": 366,
+              "rate": 0.9918,
+              "ci95": [
+                0.9762,
+                0.9972
+              ]
+            },
+            "plain": {
+              "count": 195,
+              "total": 195,
+              "rate": 1.0,
+              "ci95": [
+                0.9807,
+                1.0
+              ]
+            },
+            "reworded": {
+              "count": 161,
+              "total": 161,
+              "rate": 1.0,
+              "ci95": [
+                0.9767,
+                1.0
+              ]
+            }
+          }
+        },
+        "clauses_listed": {
+          "5": 366
+        }
+      },
+      "cost_latency": {
+        "claims_with_calls": 80,
+        "calls": 446,
+        "input_tokens": 411406,
+        "output_tokens": 133757,
+        "latency_s_per_claim_mean": 21.608,
+        "latency_s_per_claim_median": 21.698,
+        "cost_usd": 0.142,
+        "cost_usd_per_claim_mean": 0.001775
+      },
+      "claims_to_look_at": [
+        {
+          "claim_id": "test_0001",
+          "category": "single_fault",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": [
+            "unmet_condition, line 2"
+          ]
+        },
+        {
+          "claim_id": "test_0008",
+          "category": "single_fault",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [
+            "line_total_error"
+          ],
+          "false_flags": []
+        },
+        {
+          "claim_id": "test_0009",
+          "category": "format_variation",
+          "expected_label": "NO_ISSUES_DETECTED",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": []
+        },
+        {
+          "claim_id": "test_0010",
+          "category": "format_variation",
+          "expected_label": "NO_ISSUES_DETECTED",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": [
+            "unmet_condition, line 2"
+          ]
+        },
+        {
+          "claim_id": "test_0012",
+          "category": "clean",
+          "expected_label": "NO_ISSUES_DETECTED",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": [
+            "unmet_condition, line 2",
+            "unmet_condition, line 5"
+          ]
+        },
+        {
+          "claim_id": "test_0013",
+          "category": "multi_fault",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [
+            "unmet_condition, line 1"
+          ],
+          "false_flags": [
+            "excluded_service, line 1"
+          ]
+        },
+        {
+          "claim_id": "test_0014",
+          "category": "ambiguous",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": [
+            "unmet_condition, line 2"
+          ]
+        },
+        {
+          "claim_id": "test_0021",
+          "category": "multi_fault",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": [
+            "unmet_condition, line 1"
+          ]
+        },
+        {
+          "claim_id": "test_0023",
+          "category": "ambiguous",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": [
+            "unmet_condition, line 2"
+          ]
+        },
+        {
+          "claim_id": "test_0028",
+          "category": "clean",
+          "expected_label": "NO_ISSUES_DETECTED",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": []
+        },
+        {
+          "claim_id": "test_0030",
+          "category": "multi_fault",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [
+            "line_total_error"
+          ],
+          "false_flags": []
+        },
+        {
+          "claim_id": "test_0033",
+          "category": "ambiguous",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": [
+            "unmet_condition, line 2"
+          ]
+        },
+        {
+          "claim_id": "test_0037",
+          "category": "format_variation",
+          "expected_label": "NO_ISSUES_DETECTED",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": []
+        },
+        {
+          "claim_id": "test_0038",
+          "category": "ambiguous",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NO_ISSUES_DETECTED",
+          "missed": [],
+          "false_flags": []
+        },
+        {
+          "claim_id": "test_0039",
+          "category": "multi_fault",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": [
+            "unmet_condition, line 5"
+          ]
+        },
+        {
+          "claim_id": "test_0043",
+          "category": "format_variation",
+          "expected_label": "NO_ISSUES_DETECTED",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": []
+        },
+        {
+          "claim_id": "test_0044",
+          "category": "format_variation",
+          "expected_label": "NO_ISSUES_DETECTED",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": []
+        },
+        {
+          "claim_id": "test_0045",
+          "category": "multi_fault",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": [
+            "unmet_condition, line 4"
+          ]
+        },
+        {
+          "claim_id": "test_0046",
+          "category": "ambiguous",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": [
+            "unmet_condition, line 4"
+          ]
+        },
+        {
+          "claim_id": "test_0048",
+          "category": "clean",
+          "expected_label": "NO_ISSUES_DETECTED",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": [
+            "unmet_condition, line 2"
+          ]
+        },
+        {
+          "claim_id": "test_0050",
+          "category": "single_fault",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": [
+            "unmet_condition, line 1"
+          ]
+        },
+        {
+          "claim_id": "test_0052",
+          "category": "single_fault",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [
+            "unmet_condition, line 5"
+          ],
+          "false_flags": [
+            "excluded_service, line 5"
+          ]
+        },
+        {
+          "claim_id": "test_0054",
+          "category": "ambiguous",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": [
+            "unmet_condition, line 4"
+          ]
+        },
+        {
+          "claim_id": "test_0056",
+          "category": "format_variation",
+          "expected_label": "NO_ISSUES_DETECTED",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": []
+        },
+        {
+          "claim_id": "test_0057",
+          "category": "single_fault",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": [
+            "unmet_condition, line 3"
+          ]
+        },
+        {
+          "claim_id": "test_0061",
+          "category": "ambiguous",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": [
+            "unmet_condition, line 4"
+          ]
+        },
+        {
+          "claim_id": "test_0067",
+          "category": "clean",
+          "expected_label": "NO_ISSUES_DETECTED",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": [
+            "unmet_condition, line 4"
+          ]
+        },
+        {
+          "claim_id": "test_0068",
+          "category": "clean",
+          "expected_label": "NO_ISSUES_DETECTED",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": []
+        },
+        {
+          "claim_id": "test_0072",
+          "category": "ambiguous",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": [
+            "unmet_condition, line 5"
+          ]
+        },
+        {
+          "claim_id": "test_0073",
+          "category": "ambiguous",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": [
+            "unmet_condition, line 1"
+          ]
+        },
+        {
+          "claim_id": "test_0077",
+          "category": "ambiguous",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NO_ISSUES_DETECTED",
+          "missed": [],
+          "false_flags": []
+        },
+        {
+          "claim_id": "test_0079",
+          "category": "multi_fault",
+          "expected_label": "NEEDS_REVIEW",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": [
+            "unmet_condition, line 2"
+          ]
+        },
+        {
+          "claim_id": "test_0080",
+          "category": "clean",
+          "expected_label": "NO_ISSUES_DETECTED",
+          "label": "NEEDS_REVIEW",
+          "missed": [],
+          "false_flags": []
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "claims": 80,
+    "claims_without_extraction": 0,
+    "accuracy": {
+      "count": 3098,
+      "total": 3098,
+      "rate": 1.0,
+      "ci95": [
+        0.9988,
+        1.0
+      ]
+    },
+    "per_group": {
+      "amounts": {
+        "count": 526,
+        "total": 526,
+        "rate": 1.0,
+        "ci95": [
+          0.9927,
+          1.0
+        ]
+      },
+      "dates": {
+        "count": 846,
+        "total": 846,
+        "rate": 1.0,
+        "ci95": [
+          0.9955,
+          1.0
+        ]
+      },
+      "descriptions": {
+        "count": 366,
+        "total": 366,
+        "rate": 1.0,
+        "ci95": [
+          0.9896,
+          1.0
+        ]
+      },
+      "names_and_ids": {
+        "count": 720,
+        "total": 720,
+        "rate": 1.0,
+        "ci95": [
+          0.9947,
+          1.0
+        ]
+      },
+      "plan_limits": {
+        "count": 640,
+        "total": 640,
+        "rate": 1.0,
+        "ci95": [
+          0.994,
+          1.0
+        ]
+      }
+    },
+    "unexpected_items": 0,
+    "mismatches": [],
+    "quotes_found": {
+      "count": 2729,
+      "total": 2771,
+      "rate": 0.9848,
+      "ci95": [
+        0.9796,
+        0.9888
+      ]
+    }
+  }
+}

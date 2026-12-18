@@ -1,0 +1,16 @@
+SUMMIT ORTHOPEDICS
+Itemized Statement
+
+Invoice number: SO-2026-7290
+Patient: Priya Nguyen
+Date of birth: 02/20/1964
+
+Line  Date        Service                                        Amount
+1     2026-12-15  Office visit: assessment, sore right knee      $175.00
+2     2026-12-15  Office visit, evaluation of right knee pain    $160.00
+3     2026-12-31  Office visit, evaluation of right knee pain    $220.00
+4     2027-01-01  Extended office visit, 45 minutes              $205.00
+
+Total charges: $760.00
+Paid by patient: $760.00
+Balance due: $0.00

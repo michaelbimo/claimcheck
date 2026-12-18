@@ -1,0 +1,16 @@
+GREENFIELD FAMILY PRACTICE
+Itemized Statement
+
+Invoice number: GFP-2026-7677
+Patient: Thomas Hughes
+Date of birth: 05/09/1987
+
+Line  Date        Service                                        Amount
+1     2026-06-02  Office visit, cosmetic consultation            170.00 USD
+2     2026-06-05  Office visit, evaluation of lower back pain    215.00 USD
+3     2026-06-09  Office visit for an aching lower back          155.00 USD
+4     2026-06-14  CT scan of chest, without contrast             430.00 USD
+
+Total charges: 970.00 USD
+Paid by patient: 970.00 USD
+Balance due: 0.00 USD

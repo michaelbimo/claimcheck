@@ -1,0 +1,18 @@
+BAYVIEW MEDICAL ASSOCIATES
+Itemized Statement
+
+Invoice number: BMA-2026-1035
+Patient: Aisha Moreau
+Date of birth: 01/15/1954
+
+Line  Date        Service                                        Amount
+1     2026-06-11  Urine dipstick analysis                        $30.00
+2     2026-06-13  Brace sizing and adjustment by supplier        $35.00
+3     2026-06-17  Throat swab culture                            $55.00
+4     2026-06-18  Cardiology office visit, physician referral    $230.00
+5     2026-06-18  CT of the thorax, without contrast             $595.00
+6     2026-06-23  Telehealth visit by video, follow-up           $115.00
+
+Total charges: $1,060.00
+Paid by patient: $1,060.00
+Balance due: $0.00

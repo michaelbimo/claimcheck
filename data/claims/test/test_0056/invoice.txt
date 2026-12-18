@@ -1,0 +1,15 @@
+BAYVIEW MEDICAL ASSOCIATES
+Itemized Statement
+
+Invoice number: BMA-2026-9834
+Patient: Omar Chen
+Date of birth: 06/28/1993
+
+Line  Date        Service                                        Amount
+1     2026-03-03  Hinged knee brace                              $145.00
+2     2026-03-09  Hinged knee brace                              $120.00
+3     2026-03-09  Urinalysis                                     $35.00
+
+Total charges: $300.00
+Paid by patient: $300.00
+Balance due: $0.00

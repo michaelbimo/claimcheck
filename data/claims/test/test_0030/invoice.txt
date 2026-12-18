@@ -1,0 +1,16 @@
+SUMMIT ORTHOPEDICS
+Itemized Statement
+
+Invoice number: SO-2026-1376
+Patient: Laura Reyes
+Date of birth: 02/18/1955
+
+Line  Date        Service                                        Amount
+1     2026-10-21  CT scan of chest, without contrast             $595.00
+2     2026-10-21  Blood sample analysis, full cell count         $35.00
+3     2026-10-24  Physiotherapy, athletic conditioning           $95.00
+4     2026-11-01  MRI of brain, with contrast, auth denied       $845.00
+
+Total charges: $1,765.00
+Paid by patient: $1,765.00
+Balance due: $0.00

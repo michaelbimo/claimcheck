@@ -1,0 +1,16 @@
+MEMBER REIMBURSEMENT CLAIM FORM
+
+Plan ID: HP-BRONZE-2026
+Member ID: M-725483
+Member name: Priya Chen
+Date of birth: 1959-06-09
+Patient relationship to member: Self
+Address: 174 Elm Street, Providence, RI 02903
+
+Provider name: Summit Orthopedics
+Dates of service: 2026-08-25 to 2026-09-11
+Total amount claimed: $1,190.00
+Itemized bill attached: Yes
+
+Member signature: Priya Chen
+Date signed: 2026-09-14

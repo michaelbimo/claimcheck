@@ -1,0 +1,16 @@
+MEMBER REIMBURSEMENT CLAIM FORM
+
+Plan ID: HP-SILVER-2026
+Member ID: M-240435
+Member name: Lucas Bennett
+Date of birth: 1994-11-12
+Patient relationship to member: Self
+Address: 250 Oak Avenue, Providence, RI 02903
+
+Provider name: Bayview Medical Associates
+Dates of service: 2026-08-27 to 2026-09-05
+Total amount claimed: $1,445.00
+Itemized bill attached: Yes
+
+Member signature: Lucas Bennett
+Date signed: 2026-09-13

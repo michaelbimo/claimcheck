@@ -1,0 +1,17 @@
+GREENFIELD FAMILY PRACTICE
+Itemized Statement
+
+Invoice number: GFP-2026-5818
+Patient: Maria Grant
+Date of birth: 02/19/1964
+
+Line  Date        Service                                        Amount
+1     2026-08-01  Sterile wound dressings, pack of 10            $30.00
+2     2026-08-03  Knee brace with side hinges                    $145.00
+3     2026-08-05  Brace sizing and adjustment by supplier        $45.00
+4     2026-08-11  Replacement knee brace, earlier one broken     $150.00
+5     2026-08-13  Office visit, evaluation of lower back pain    $155.00
+
+Total charges: $525.00
+Paid by patient: $525.00
+Balance due: $0.00

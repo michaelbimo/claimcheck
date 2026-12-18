@@ -1,0 +1,16 @@
+MEMBER REIMBURSEMENT CLAIM FORM
+
+Plan ID: HP-GOLD-2026
+Member ID: M-478272
+Member name: Mei Silva
+Date of birth: 1957-08-13
+Patient relationship to member: Self
+Address: 32 Elm Street, Providence, RI 02903
+
+Provider name: Greenfield Family Practice
+Dates of service: 2026-02-27 to 2026-03-16
+Total amount claimed: $275.00
+Itemized bill attached: Yes
+
+Member signature: Mei Silva
+Date signed: 2026-03-24

@@ -1,0 +1,15 @@
+HILLCREST CARE CLINIC
+Itemized Statement
+
+Invoice number: HCC-2026-4040
+Patient: Priya Chen
+Date of birth: 02/13/1970
+
+Line  Date        Service                                        Amount
+1     2026-07-26  Video call with doctor, recheck                $120.00
+2     2026-07-29  Custom-made knee brace                         $340.00
+3     2026-08-07  Knee brace renewal, earlier one broken         $135.00
+
+Total charges: $595.00
+Paid by patient: $595.00
+Balance due: $0.00

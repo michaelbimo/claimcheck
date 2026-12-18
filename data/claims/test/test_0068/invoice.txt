@@ -1,0 +1,16 @@
+HILLCREST CARE CLINIC
+Itemized Statement
+
+Invoice number: HCC-2026-6624
+Patient: Brian Ahmed
+Date of birth: 08/01/1976
+
+Line  Date        Service                                        Amount
+1     2026-02-13  Knee brace renewal, earlier one broken         $130.00
+2     2026-02-22  Crutches on hire, 6 weeks                      $55.00
+3     2026-02-28  Office visit, review of test results           $100.00
+4     2026-03-03  Rigid ankle brace                              $265.00
+
+Total charges: $550.00
+Paid by patient: $550.00
+Balance due: $0.00

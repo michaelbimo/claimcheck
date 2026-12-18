@@ -1,0 +1,15 @@
+HILLCREST CARE CLINIC
+Itemized Statement
+
+Invoice number: HCC-2026-8645
+Patient: Thomas Reyes
+Date of birth: 09/28/1995
+
+Line  Date        Service                                        Amount
+1     2026-01-14  Physiotherapy session, manual therapy          $125.00
+2     2026-01-29  Office visit, evaluation of right knee pain    $185.00
+3     2026-01-31  Open-scanner MRI, shoulder, without contrast   $620.00
+
+Total charges: $930.00
+Paid by patient: $930.00
+Balance due: $0.00

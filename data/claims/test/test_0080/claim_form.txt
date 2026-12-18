@@ -1,0 +1,16 @@
+MEMBER REIMBURSEMENT CLAIM FORM
+
+Plan ID: HP-BRONZE-2026
+Member ID: M-134017
+Member name: Aisha Foster
+Date of birth: 1951-02-11
+Patient relationship to member: Self
+Address: 2 Elm Street, Portland, ME 04101
+
+Provider name: Hillcrest Care Clinic
+Dates of service: 2026-10-09 to 2026-10-27
+Total amount claimed: $1,610.00
+Itemized bill attached: Yes
+
+Member signature: Aisha Foster
+Date signed: 2026-10-30

@@ -1,0 +1,18 @@
+HARBOR VIEW PHYSICIANS
+Itemized Statement
+
+Invoice number: HVP-2026-6798
+Patient: Lucas Walker
+Date of birth: 04/01/1951
+
+Line  Date        Service                                        Amount
+1     2026-05-01  Office visit, follow-up                        $125.00
+2     2026-05-03  Ankle brace with stiff side stays              $260.00
+3     2026-05-04  Ankle brace with stiff side stays              $255.00
+4     2026-05-08  Pool physiotherapy, physician-prescribed       $105.00
+5     2026-05-15  MRI scan of the lower back, without contrast   $960.00
+6     2026-05-16  Office visit, evaluation of lower back pain    $205.00
+
+Total charges: $1,910.00
+Paid by patient: $1,910.00
+Balance due: $0.00

@@ -1,0 +1,15 @@
+HARBOR VIEW PHYSICIANS
+Itemized Statement
+
+Invoice number: HVP-2026-6631
+Patient: Aisha Chen
+Date of birth: 08/07/1965
+
+Line  Date        Service                                        Amount
+1     2026-10-24  Blood sample analysis, full cell count         $35.00
+2     2026-10-28  Physiotherapy appointment, 90 minutes          $205.00
+3     2026-11-03  Video call with doctor, recheck                $100.00
+
+Total charges: $340.00
+Paid by patient: $340.00
+Balance due: $0.00

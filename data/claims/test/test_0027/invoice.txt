@@ -1,0 +1,15 @@
+GREENFIELD FAMILY PRACTICE
+Itemized Statement
+
+Invoice number: GFP-2026-1991
+Patient: Fatima Larsen
+Date of birth: 07/19/1954
+
+Line  Date        Service                                        Amount
+1     2026-03-08  Physiotherapy session, manual therapy          $110.00
+2     2026-03-10  Physiotherapy session, manual therapy          $125.00
+3     2026-03-17  Office visit to go over laboratory findings    $125.00
+
+Total charges: $360.00
+Paid by patient: $360.00
+Balance due: $0.00

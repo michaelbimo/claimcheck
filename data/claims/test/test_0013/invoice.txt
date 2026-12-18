@@ -1,0 +1,15 @@
+HILLCREST CARE CLINIC
+Itemized Statement
+
+Invoice number: HCC-2026-1635
+Patient: Thomas Silva
+Date of birth: 07/24/2000
+
+Line  Date        Service                                        Amount
+1     2026-02-20  Specialist office visit, self-referred         $200.00
+2     2026-02-25  Urinalysis                                     $15.00
+3     2026-02-28  Physiotherapy session, manual therapy          $115.00
+
+Total charges: $330.00
+Paid by patient: $330.00
+Balance due: $0.00

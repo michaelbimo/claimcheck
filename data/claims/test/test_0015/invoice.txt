@@ -1,0 +1,17 @@
+LAKESIDE CLINIC
+Itemized Statement
+
+Invoice number: LC-2026-5694
+Patient: Laura Silva
+Date of birth: 10/19/1993
+
+Line  Date        Service                                        Amount
+1     2026-09-29  Brace fitting and adjustment                   $35.00
+2     2026-10-05  Pharyngeal swab, bacterial growth test         $60.00
+3     2026-10-07  Sedative given for MRI, ordered by physician   $165.00
+4     2026-10-15  Urine dipstick analysis                        $20.00
+5     2026-10-15  Brace fitting and adjustment                   $50.00
+
+Total charges: $330.00
+Paid by patient: $330.00
+Balance due: $0.00

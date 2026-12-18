@@ -1,0 +1,18 @@
+HARBOR VIEW PHYSICIANS
+Itemized Statement
+
+Invoice number: HVP-2026-5652
+Patient: Robert Hughes
+Date of birth: 10/10/1970
+
+Line  Date        Service                                        Amount
+1     2026-07-20  Office visit, review of test results           $145.00
+2     2026-07-23  Ankle brace with stiff side stays              $270.00
+3     2026-07-31  Physiotherapy session, electrotherapy          $115.00
+4     2026-07-31  Office visit for an aching lower back          $220.00
+5     2026-08-03  MRI of left shoulder                           $835.00
+6     2026-08-04  Telehealth visit by video, follow-up           $70.00
+
+Total charges: $1,655.00
+Paid by patient: $1,655.00
+Balance due: $0.00

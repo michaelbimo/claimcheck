@@ -1,0 +1,16 @@
+GREENFIELD FAMILY PRACTICE
+Itemized Statement
+
+Invoice number: GFP-2026-4500
+Patient: Brian Costa
+Date of birth: 11/01/1966
+
+Line  Date        Service                                        Amount
+1     2025-12-28  Rigid ankle brace                              275.00 USD
+2     2026-01-01  Throat swab culture                            40.00 USD
+3     2026-01-03  Gauze pads, sterile, 10 pack                   40.00 USD
+4     2026-01-09  Brand-name prescription, no generic available  70.00 USD
+
+Total charges: 425.00 USD
+Paid by patient: 425.00 USD
+Balance due: 0.00 USD

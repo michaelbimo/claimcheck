@@ -1,0 +1,18 @@
+SUMMIT ORTHOPEDICS
+Itemized Statement
+
+Invoice number: SO-2026-3187
+Patient: Daniel Walker
+Date of birth: 05/13/1979
+
+Line  Date        Service                                        Amount
+1     2026-08-05  Office visit, follow-up                        $145.00
+2     2026-08-05  Pharyngeal swab, bacterial growth test         $65.00
+3     2026-08-09  CT scan of chest, without contrast             $565.00
+4     2026-08-13  Open MRI of shoulder, without contrast         $715.00
+5     2026-08-14  MRI scan of the lower back, without contrast   $765.00
+6     2026-08-21  Office visit, evaluation of lower back pain    $195.00
+
+Total charges: $2,450.00
+Paid by patient: $2,450.00
+Balance due: $0.00

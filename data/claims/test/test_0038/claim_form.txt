@@ -1,0 +1,16 @@
+MEMBER REIMBURSEMENT CLAIM FORM
+
+Plan ID: HP-BRONZE-2026
+Member ID: M-174682
+Member name: Robert Hughes
+Date of birth: 1970-10-10
+Patient relationship to member: Self
+Address: 207 Elm Street, Springfield, MA 01103
+
+Provider name: Harbor View Physicians
+Dates of service: 2026-07-20 to 2026-08-04
+Total amount claimed: $1,655.00
+Itemized bill attached: Yes
+
+Member signature: Robert Hughes
+Date signed: 2026-08-12

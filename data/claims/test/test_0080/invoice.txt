@@ -1,0 +1,18 @@
+HILLCREST CARE CLINIC
+Itemized Statement
+
+Invoice number: HCC-2026-7600
+Patient: Aisha Foster
+Date of birth: 02/11/1951
+
+Line  Date        Service                                        Amount
+1     2026-10-09  Extended office visit, 45 minutes              $260.00
+2     2026-10-14  MRI of lumbar spine, without contrast          $1,025.00
+3     2026-10-16  Gauze pads, sterile, 10 pack                   $25.00
+4     2026-10-22  Throat swab culture                            $30.00
+5     2026-10-25  Office visit for an aching lower back          $180.00
+6     2026-10-27  Office visit, review of test results           $90.00
+
+Total charges: $1,610.00
+Paid by patient: $1,610.00
+Balance due: $0.00
